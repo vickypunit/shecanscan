@@ -1,0 +1,612 @@
+{
+  "fallback": {
+    "answer": "I couldn't find a matching answer. Please contact our team and we'll be happy to help.",
+    "linkLabel": "Contact us",
+    "linkUrl": "/contact/"
+  },
+  "entries": [
+    {
+      "category": "Getting started",
+      "question": "When will the center open?",
+      "answer": "The center is under construction, and an opening date has not been confirmed. Contact us to register your interest or ask for updates.",
+      "keywords": [
+        "opening",
+        "open",
+        "currently open",
+        "is it open",
+        "open date",
+        "when open",
+        "center open",
+        "opening date",
+        "kab khulega",
+        "kab open"
+      ],
+      "linkLabel": "Contact us",
+      "linkUrl": "/contact/",
+      "suggested": true
+    },
+    {
+      "category": "Appointments",
+      "question": "How do I send an appointment enquiry?",
+      "answer": "Open the Book your slot page and complete the enquiry form. It opens a WhatsApp draft for you to review; you choose whether to send it. The enquiry itself does not confirm an appointment.",
+      "keywords": [
+        "book",
+        "booking",
+        "appointment",
+        "slot",
+        "reserve",
+        "schedule",
+        "book slot",
+        "appointment kaise",
+        "booking kaise"
+      ],
+      "linkLabel": "Book your slot",
+      "linkUrl": "/book-appointment/",
+      "suggested": true
+    },
+    {
+      "category": "Appointments",
+      "question": "Is booking free?",
+      "answer": "The appointment enquiry page does not list a fee. Please contact our team to confirm current booking details.",
+      "keywords": [
+        "free",
+        "booking fee",
+        "payment",
+        "charge",
+        "cost to book",
+        "paise",
+        "payment lagega"
+      ],
+      "linkLabel": "Book your slot",
+      "linkUrl": "/book-appointment/",
+      "suggested": false
+    },
+    {
+      "category": "Appointments",
+      "question": "Does an enquiry confirm an appointment?",
+      "answer": "Sending a general enquiry does not confirm an appointment. Use the Book your slot page for the appointment flow, or contact us if you are unsure.",
+      "keywords": [
+        "enquiry confirm",
+        "appointment confirm",
+        "confirmed",
+        "confirmation",
+        "enquiry appointment",
+        "booking confirm",
+        "confirm hua"
+      ],
+      "linkLabel": "Book your slot",
+      "linkUrl": "/book-appointment/",
+      "suggested": false
+    },
+    {
+      "category": "Contact",
+      "question": "How can I contact SheCanScan?",
+      "answer": "Call us on +91 88006 33291, email info@shecanscan.com, or send an enquiry through our contact page.",
+      "keywords": [
+        "contact",
+        "phone",
+        "call",
+        "email",
+        "whatsapp",
+        "number",
+        "reach",
+        "baat",
+        "sampark"
+      ],
+      "linkLabel": "Contact us",
+      "linkUrl": "/contact/",
+      "suggested": true
+    },
+    {
+      "category": "Contact",
+      "question": "What is your phone number?",
+      "answer": "You can call SheCanScan on +91 88006 33291.",
+      "keywords": [
+        "phone number",
+        "telephone",
+        "call number",
+        "mobile number",
+        "phone"
+      ],
+      "linkLabel": "Contact us",
+      "linkUrl": "/contact/",
+      "suggested": false
+    },
+    {
+      "category": "Contact",
+      "question": "What is your email address?",
+      "answer": "Email us at info@shecanscan.com.",
+      "keywords": [
+        "email",
+        "mail id",
+        "email address",
+        "gmail"
+      ],
+      "linkLabel": "Contact us",
+      "linkUrl": "/contact/",
+      "suggested": false
+    },
+    {
+      "category": "Contact",
+      "question": "Where is the center located?",
+      "answer": "Our listed address is Tower C, 4th Floor, Bhutani Technopark, C-403, Sector 127, Noida, Uttar Pradesh 201313. The center is under construction; please contact us before planning a visit.",
+      "keywords": [
+        "address",
+        "location",
+        "where",
+        "directions",
+        "map",
+        "noida",
+        "sector 127",
+        "pata"
+      ],
+      "linkLabel": "See contact details",
+      "linkUrl": "/contact/",
+      "suggested": false
+    },
+    {
+      "category": "Contact",
+      "question": "What are your opening hours?",
+      "answer": "Visitor hours have not been confirmed while the center is under construction. Please contact our team before visiting.",
+      "keywords": [
+        "hours",
+        "timing",
+        "open today",
+        "working hours",
+        "visiting time",
+        "kab khulte"
+      ],
+      "linkLabel": "Contact us",
+      "linkUrl": "/contact/",
+      "suggested": false
+    },
+    {
+      "category": "Screening information",
+      "question": "What can you tell me about breast health?",
+      "answer": "Our breast health page shares general information to support a conversation. Screening decisions depend on individual circumstances; please discuss options and their limitations with a qualified healthcare professional.",
+      "keywords": [
+        "breast",
+        "breast health",
+        "breast screening",
+        "mammogram",
+        "mammography",
+        "thermal imaging",
+        "breast cancer",
+        "breast check"
+      ],
+      "linkLabel": "Breast health information",
+      "linkUrl": "/screenings/breast-health/",
+      "suggested": true
+    },
+    {
+      "category": "Screening information",
+      "question": "What can you tell me about cervical health?",
+      "answer": "Our cervical health page shares general information. Screening and follow-up depend on personal health history and clinical guidance; please discuss questions with a qualified healthcare professional.",
+      "keywords": [
+        "cervical",
+        "cervix",
+        "cervical health",
+        "cervical screening",
+        "pap smear",
+        "hpv",
+        "cervical test"
+      ],
+      "linkLabel": "Cervical health information",
+      "linkUrl": "/screenings/cervical-health/",
+      "suggested": false
+    },
+    {
+      "category": "Screening information",
+      "question": "Does screening guarantee that cancer will be found or ruled out?",
+      "answer": "No. Screening cannot detect every cancer or rule out every disease. A qualified healthcare professional can explain limitations and next steps.",
+      "keywords": [
+        "guarantee",
+        "detect every",
+        "rule out",
+        "negative result",
+        "screening result",
+        "cancer found"
+      ],
+      "linkLabel": "Screening information",
+      "linkUrl": "/screenings/",
+      "suggested": false
+    },
+    {
+      "category": "Screening information",
+      "question": "Can thermal imaging replace established breast screening?",
+      "answer": "No. Thermal imaging should not be treated as a replacement for established breast screening or diagnostic methods. Please discuss screening options with a qualified healthcare professional.",
+      "keywords": [
+        "thermal imaging",
+        "thermography",
+        "thermogram",
+        "replace mammogram",
+        "thermal scan"
+      ],
+      "linkLabel": "Breast health information",
+      "linkUrl": "/screenings/breast-health/",
+      "suggested": false
+    },
+    {
+      "category": "Medical safety",
+      "question": "Can this chatbot advise me about symptoms or test results?",
+      "answer": "No. This chatbot shares general website information only and cannot assess symptoms, recommend tests, or interpret results. Please speak with a qualified healthcare professional. For urgent concerns, contact local emergency services.",
+      "keywords": [
+        "symptom",
+        "pain",
+        "lump",
+        "bleeding",
+        "test result",
+        "diagnosis",
+        "what test",
+        "medical advice",
+        "emergency",
+        "urgent"
+      ],
+      "linkLabel": "Medical disclaimer",
+      "linkUrl": "/medical-disclaimer/",
+      "suggested": false
+    },
+    {
+      "category": "Packages",
+      "question": "How much do packages cost?",
+      "answer": "Package prices shown on the website are planning information and have not been verified for public launch. Please contact us for current details.",
+      "keywords": [
+        "package",
+        "packages",
+        "price",
+        "cost",
+        "pricing",
+        "inclusions",
+        "screening package"
+      ],
+      "linkLabel": "View packages",
+      "linkUrl": "/packages/",
+      "suggested": false
+    },
+    {
+      "category": "Memberships",
+      "question": "What do memberships include?",
+      "answer": "Membership benefits, eligibility, terms, and prices are still unconfirmed planning information. Please contact us for updates.",
+      "keywords": [
+        "membership",
+        "memberships",
+        "benefits",
+        "eligibility",
+        "membership price",
+        "silver",
+        "gold",
+        "platinum"
+      ],
+      "linkLabel": "View memberships",
+      "linkUrl": "/memberships/",
+      "suggested": false
+    },
+    {
+      "category": "Corporate wellness",
+      "question": "Do you offer corporate wellness programs?",
+      "answer": "We welcome enquiries about women-focused wellness conversations for organisations. Please contact us to discuss your needs.",
+      "keywords": [
+        "corporate",
+        "workplace",
+        "organisation",
+        "organization",
+        "employee wellness",
+        "company",
+        "corporate wellness"
+      ],
+      "linkLabel": "Corporate wellness",
+      "linkUrl": "/corporate-wellness/",
+      "suggested": false
+    },
+    {
+      "category": "Privacy",
+      "question": "Does the chatbot save my messages?",
+      "answer": "No. This chatbot matches your message on this page. It does not send or save the chat on the website. Please do not share personal or sensitive health information here.",
+      "keywords": [
+        "privacy",
+        "save chat",
+        "save",
+        "store",
+        "messages",
+        "chat history",
+        "store messages",
+        "personal data",
+        "data stored",
+        "confidential",
+        "private",
+        "data"
+      ],
+      "linkLabel": "Privacy policy",
+      "linkUrl": "/privacy-policy/",
+      "suggested": false
+    },
+    {
+      "category": "About SheCanScan",
+      "question": "What is SheCanScan?",
+      "answer": "SheCanScan is a women-focused preventive healthcare initiative by SheWings Healthcare. The screening center is currently under construction.",
+      "keywords": [
+        "about",
+        "what is shecanscan",
+        "who are you",
+        "shecan scan",
+        "shewings",
+        "company"
+      ],
+      "linkLabel": "About SheCanScan",
+      "linkUrl": "/about/",
+      "suggested": false
+    },
+    {
+      "category": "Screening information",
+      "question": "Which screening information is on the website?",
+      "answer": "The website currently shares general information about breast and cervical health. Screening availability and suitability should be confirmed with a qualified healthcare professional; the center is under construction.",
+      "keywords": [
+        "screening",
+        "screenings",
+        "screening information",
+        "breast",
+        "cervical",
+        "tests",
+        "services"
+      ],
+      "linkLabel": "View screening information",
+      "linkUrl": "/screenings/",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "Good morning",
+      "answer": "Hello! How can I help you with SheCanScan today?",
+      "keywords": [
+        "good morning",
+        "morning",
+        "gm"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "Good afternoon",
+      "answer": "Hello! How can I help you with SheCanScan today?",
+      "keywords": [
+        "good afternoon",
+        "afternoon"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "Good evening",
+      "answer": "Hello! How can I help you with SheCanScan today?",
+      "keywords": [
+        "good evening",
+        "evening",
+        "good night"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "Hello",
+      "answer": "Hello! How can I help you with SheCanScan today?",
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "namaste",
+        "greetings",
+        "good day"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Pleasantries",
+      "question": "Thank you",
+      "answer": "You're welcome! Is there anything else I can help you with?",
+      "keywords": [
+        "thank you",
+        "thanks",
+        "thank you so much",
+        "shukriya"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Pleasantries",
+      "question": "Goodbye",
+      "answer": "Goodbye! Feel free to come back if you have another question.",
+      "keywords": [
+        "goodbye",
+        "bye",
+        "see you",
+        "take care"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Getting started",
+      "question": "Can I visit the center now?",
+      "answer": "The center is under construction and visitor hours have not been confirmed. Please contact our team before planning a visit.",
+      "keywords": [
+        "visit",
+        "can i visit",
+        "visiting",
+        "walk in",
+        "walk-in",
+        "center visit"
+      ],
+      "linkLabel": "Contact us",
+      "linkUrl": "/contact/",
+      "suggested": false
+    },
+    {
+      "category": "Appointments",
+      "question": "What happens after I send an enquiry?",
+      "answer": "The appointment enquiry opens a WhatsApp draft for you to review and choose whether to send. An enquiry does not confirm an appointment; our team may contact you to discuss details.",
+      "keywords": [
+        "after enquiry",
+        "after i enquire",
+        "what happens next",
+        "enquiry sent",
+        "submitted enquiry",
+        "next step"
+      ],
+      "linkLabel": "Book your slot",
+      "linkUrl": "/book-appointment/",
+      "suggested": false
+    },
+    {
+      "category": "Appointments",
+      "question": "Can I change or cancel an appointment?",
+      "answer": "Please contact our team to discuss a change or cancellation. The website does not currently provide a self-service appointment change flow.",
+      "keywords": [
+        "change appointment",
+        "reschedule",
+        "cancel appointment",
+        "cancellation",
+        "edit booking"
+      ],
+      "linkLabel": "Contact us",
+      "linkUrl": "/contact/",
+      "suggested": false
+    },
+    {
+      "category": "Medical safety",
+      "question": "Can you recommend a screening for me?",
+      "answer": "This chatbot cannot assess your health or recommend a screening. Please discuss your health history and options with a qualified healthcare professional.",
+      "keywords": [
+        "recommend screening",
+        "which screening for me",
+        "what test should i take",
+        "suggest a test",
+        "screening for me"
+      ],
+      "linkLabel": "Medical disclaimer",
+      "linkUrl": "/medical-disclaimer/",
+      "suggested": false
+    },
+    {
+      "category": "About SheCanScan",
+      "question": "Where can I learn about the team?",
+      "answer": "Visit our team page to learn more about the people behind SheCanScan.",
+      "keywords": [
+        "team",
+        "our team",
+        "staff",
+        "doctors",
+        "who works here",
+        "meet the team"
+      ],
+      "linkLabel": "Meet the team",
+      "linkUrl": "/our-team/",
+      "suggested": false
+    },
+    {
+      "category": "Privacy",
+      "question": "Is this an AI chatbot?",
+      "answer": "This assistant uses a fixed set of keyword-matched answers from the website knowledge file. It does not generate medical advice, and your chat is not sent or saved by the website.",
+      "keywords": [
+        "ai chatbot",
+        "are you ai",
+        "artificial intelligence",
+        "how do you work",
+        "chatbot"
+      ],
+      "linkLabel": "Privacy policy",
+      "linkUrl": "/privacy-policy/",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "How are you?",
+      "answer": "I'm doing well, thank you for asking! I'm Sia, here to help with SheCanScan. How are you doing?",
+      "keywords": [
+        "how are you",
+        "how are you doing",
+        "how are u",
+        "how r u",
+        "how is it going",
+        "hows it going",
+        "whats up",
+        "what is up"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "What is your name?",
+      "answer": "My name is Sia. I'm SheCanScan's virtual assistant, here to help with general website questions.",
+      "keywords": [
+        "what is your name",
+        "whats your name",
+        "who are you",
+        "your name",
+        "aapka naam",
+        "tumhara naam"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "What can you help me with?",
+      "answer": "I can help with general information about SheCanScan, appointments, contact details, and the information available on this website. What would you like to know?",
+      "keywords": [
+        "what can you do",
+        "what can you help",
+        "how can you help",
+        "help me",
+        "what do you do",
+        "can you help me",
+        "what are your features"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "Nice to meet you",
+      "answer": "Nice to meet you too! I'm Sia. Ask me anything about SheCanScan, or just say hello anytime.",
+      "keywords": [
+        "nice to meet you",
+        "pleasure to meet you",
+        "happy to meet you"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    },
+    {
+      "category": "Greetings",
+      "question": "Are you a real person?",
+      "answer": "I'm Sia, SheCanScan's virtual assistant. I can answer general website questions using a set of prepared answers.",
+      "keywords": [
+        "are you real",
+        "real person",
+        "human",
+        "are you a person",
+        "real human",
+        "bot or human"
+      ],
+      "linkLabel": "",
+      "linkUrl": "",
+      "suggested": false
+    }
+  ]
+}

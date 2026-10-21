@@ -34,3 +34,22 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Run
+
+```bash
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # static export -> out/
+```
+
+Dark / light mode toggle is in the header (remembers the choice, follows system theme on first visit).
+
+## Q&A chatbot
+
+The site has a browser-based, keyword-matching chatbot. Edit `src/data/chatbot-knowledge.xlsx`, then run `npm run sync-chatbot` to regenerate its bundled JSON before previewing or building. See [CHATBOT_SETUP.md](./CHATBOT_SETUP.md) for the workbook format and safety notes.
+
+## Theme & page heroes
+- Theme: "Orchid & Gold" (violet + rose + gold). Tokens live at the top of `src/app/globals.css` (light + dark).
+- Home keeps the team-photo hero. Every inner page has its own hero layout and colour tone:
+  edit `hero` (layout/visual) and `tone` (colour) in each `src/app/**/page.tsx`. Visuals live in `src/components/page-hero.tsx`.
