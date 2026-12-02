@@ -2,8 +2,10 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, MessageCircle, RotateCcw, Send, Sparkles, X } from "lucide-react";
+import { ArrowUpRight, RotateCcw, Send, Sparkles, X } from "lucide-react";
 import knowledge from "@/data/chatbot-knowledge.json";
+import { isMedicalAdviceRequest, matchSmallTalk } from "@/lib/smalltalk";
+import { medicalSafetyReply } from "@/data/smalltalk";
 
 type ChatMessage = {
   role: "assistant" | "user";
@@ -58,24 +60,6 @@ function findAnswer(message: string) {
   return bestScore >= 2.5 ? best : undefined;
 }
 
-function greetingResponse(message: string) {
-  const query = normalize(message);
-  const phrase = query.includes("good morning")
-    ? "Good morning"
-    : query.includes("good afternoon")
-      ? "Good afternoon"
-      : query.includes("good evening")
-        ? "Good evening"
-        : query.includes("good night")
-          ? "Good evening"
-          : new Date().getHours() < 12
-            ? "Good morning"
-            : new Date().getHours() < 17
-              ? "Good afternoon"
-              : "Good evening";
-  return `${phrase}! I'm Sia, your SheCanScan assistant. How may I help you today?`;
-}
-
 const greeting: ChatMessage = {
   role: "assistant",
   text: "Hi, I'm Sia! I can help with appointments, contact details, and general information about SheCanScan. What would you like to know?",
@@ -83,7 +67,6 @@ const greeting: ChatMessage = {
 
 export function Chatbot() {
   const [open, setOpen] = useState(false);
-  const [showHint, setShowHint] = useState(false);
   const [input, setInput] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([greeting]);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -95,28 +78,6 @@ export function Chatbot() {
 
   useEffect(() => {
     if (open) inputRef.current?.focus();
-  }, [open]);
-
-  useEffect(() => {
-    if (open) {
-      setShowHint(false);
-      return;
-    }
-
-    let hideTimer: number;
-    const showHintBriefly = () => {
-      setShowHint(true);
-      hideTimer = window.setTimeout(() => {
-        setShowHint(false);
-        showTimer = window.setTimeout(showHintBriefly, 26000);
-      }, 5000);
-    };
-    let showTimer = window.setTimeout(showHintBriefly, 3500);
-
-    return () => {
-      window.clearTimeout(showTimer);
-      window.clearTimeout(hideTimer);
-    };
   }, [open]);
 
   useEffect(() => {
@@ -138,20 +99,36 @@ export function Chatbot() {
     const text = rawMessage.trim();
     if (!text) return;
 
-    const match = findAnswer(text);
-    const answer: ChatMessage = match
-      ? {
-          role: "assistant",
-          text: match.category === "Greetings" ? greetingResponse(text) : match.answer,
-          linkLabel: match.linkLabel,
-          linkUrl: match.linkUrl,
-        }
-      : {
-          role: "assistant",
-          text: knowledge.fallback.answer,
-          linkLabel: knowledge.fallback.linkLabel,
-          linkUrl: knowledge.fallback.linkUrl,
-        };
+    const smallTalk = matchSmallTalk(text);
+    let answer: ChatMessage;
+    if (smallTalk) {
+      answer = {
+        role: "assistant",
+        text: smallTalk.reply,
+      };
+    } else if (isMedicalAdviceRequest(text)) {
+      answer = {
+        role: "assistant",
+        text: medicalSafetyReply,
+        linkLabel: "Contact us",
+        linkUrl: "/contact/",
+      };
+    } else {
+      const match = findAnswer(text);
+      answer = match
+        ? {
+            role: "assistant",
+            text: match.answer,
+            linkLabel: match.linkLabel,
+            linkUrl: match.linkUrl,
+          }
+        : {
+            role: "assistant",
+            text: knowledge.fallback.answer,
+            linkLabel: knowledge.fallback.linkLabel,
+            linkUrl: knowledge.fallback.linkUrl,
+          };
+    }
 
     setMessages((current) => [...current, { role: "user", text }, answer]);
     setInput("");
@@ -241,11 +218,29 @@ export function Chatbot() {
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
       >
-        {open ? <X size={23} /> : <><MessageCircle size={22} /><span>Ask us</span></>}
+        {open ? (
+          <X size={23} />
+        ) : (
+          <span className="chatbot-girl" aria-hidden="true">
+            <svg viewBox="0 0 64 64" role="presentation">
+              <circle cx="32" cy="32" r="32" fill="#fff0f6" />
+              <path d="M12 61c1-12 8-19 20-19s19 7 20 19" fill="#8a5bd1" />
+              <path d="M20 28c0-13 5-20 13-20 10 0 15 8 14 22l-3 15H20z" fill="#38234f" />
+              <path d="M23 27c0-9 4-14 11-14s11 5 11 14v8c0 8-5 13-11 13s-11-5-11-13z" fill="#f1bf9f" />
+              <path d="M22 28c1-11 5-17 13-17 7 0 11 5 12 13-5-1-8-4-10-8-3 5-8 9-15 12" fill="#38234f" />
+              <circle cx="30" cy="32" r="1.2" fill="#38234f" />
+              <circle cx="39" cy="32" r="1.2" fill="#38234f" />
+              <path d="M31 39c2 2 5 2 7 0" fill="none" stroke="#a34f65" strokeLinecap="round" strokeWidth="1.5" />
+              <path d="m27 44 5 5 5-5" fill="#fff" />
+              <path d="M32 49v12" stroke="#d8c6f5" strokeWidth="2" />
+            </svg>
+            <span className="chatbot-wave">👋</span>
+          </span>
+        )}
       </button>
-      {!open && showHint && (
+      {!open && (
         <button className="chatbot-hint" type="button" onClick={() => setOpen(true)} aria-label="Open chat with Sia">
-          <Sparkles size={15} /> <span>How may I help you?</span>
+          <span>Hi! How may I help you?</span>
         </button>
       )}
     </>

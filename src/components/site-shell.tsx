@@ -45,6 +45,7 @@ export function Header() {
             alt="SheCanScan by SheWings Healthcare"
             width={934}
             height={363}
+            loading="eager"
             priority
           />
         </Link>
