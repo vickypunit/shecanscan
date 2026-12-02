@@ -1,14 +1,26 @@
 export const faqs = [
   {
-    q: "When will the center open?",
-    a: "The center is under construction. Follow our updates or contact us to register your interest; enquiries do not confirm an appointment.",
+    "q": "How is SheCanScan different from a regular hospital or diagnostic center?",
+    "a": "Imagine entering a wellness space without crowded waiting rooms, confusing corridors, or waiting hours just for a rushed five-minute glance. At SheCanScan, you step into a serene, aesthetic sanctuary with attentive, experienced female doctors who listen to every concern—plus your own personal care secretary guiding you smoothly from start to finish."
   },
   {
-    q: "Does screening guarantee that cancer will be found or ruled out?",
-    a: "No. Screening cannot detect every cancer or rule out every disease. A qualified healthcare professional can explain limitations and next steps.",
+    "q": "Do I need a doctor’s prescription or referral to book a scan?",
+    "a": "Not at all! Our preventive screening packages are open to every woman ready to prioritize herself. Simply choose your package online and book your preferred callback time."
   },
   {
-    q: "Can thermal imaging replace established breast screening?",
-    a: "No. Thermal imaging should not be treated as a replacement for established screening or diagnostic methods.",
+    "q": "I feel totally fine. Do I still need a screening?",
+    "a": "Feeling fine is wonderful—and preventive screening is how you keep it that way! Early breast and cervical changes rarely cause symptoms. A gentle checkup gives your mind and heart total reassurance."
   },
+  {
+    "q": "How long does a visit take?",
+    "a": "Most of our curated packages take between 60 to 90 minutes, while our Signature and customized journeys include extra unhurried time for deep consultations and complimentary spa relaxation—so you rest, recharge, and get complete clarity in one visit."
+  },
+  {
+    "q": "Can I bring my mom, sister, or partner with me?",
+    "a": "Of course! Your private suite is designed to make you feel completely at home. Whether you want your mom, sister, or partner by your side for comfort—or prefer 100% solo privacy—your wish is always respected."
+  },
+  {
+    "q": "Does Thermalytix breast screening hurt or use radiation?",
+    "a": "Zero pain and zero radiation! Thermalytix uses non-contact thermal sensors and AI to map heat patterns without touching or compressing your breasts—making it completely safe and comfortable even for women under 30 or those with dense breast tissue."
+  }
 ];

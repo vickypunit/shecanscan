@@ -1,18 +1,41 @@
 import type { Metadata } from "next";
 import { ContentPage } from "@/components/content-page";
 import { pageMetadata } from "@/data/page-metadata";
+
+// Content of this page (from shecanscan_draft.pdf)
+const spaces = {
+  "title": "Your Wellness, Your Way!",
+  "cervical": {
+    "title": "Space 02: Know Your Cervix, Love Your Body (Cervical Health & Screening)",
+    "first": "Your cervix works quietly behind the scenes every single day.",
+    "text": "Your cervix works quietly behind the scenes every single day. Understanding what’s normal,and spotting the little signals when it needs extra care,is the ultimate form of self-care. No scary hospital vibes here! At SheCanScan, we combine modern, women-led screening tools with warm, compassionate care so every checkup feels quick, private, and empowering!",
+    "items": [
+      {
+        "label": "Pap Smear:",
+        "text": "A quick, gentle cell check using advanced"
+      },
+      {
+        "label": "VIA / VILI Visual Checks & Colposcopy:",
+        "text": "Fast, non-invasive visual evaluations performed gently by our in-house female gynaecologists for immediate clarity."
+      }
+    ]
+  },
+  "breast": {
+    "title": "Space 01: Smart, Gentle Care for Your Girls (Breast Health & Screening)",
+    "first": "Breasts are dynamic, ever-changing, and totally unique to you."
+  }
+};
+
 const page = {
   slug: "cervical-health",
-  kicker: "CERVICAL HEALTH",
-  title: "Clear, supportive information about cervical health.",
-  intro: "Cervical screening and follow-up depend on personal health history and local clinical guidance. Discuss questions with a qualified healthcare professional.",
-  hero: "reminders" as const,
+  kicker: spaces.title,
+  title: spaces.cervical.title,
+  intro: spaces.cervical.text,
+  hero: "ribbon" as const,
   tone: "mint" as const,
-  body: [
-    "A screening result is not a diagnosis. A healthcare professional can explain what results mean and whether follow-up is needed.",
-    "This general information is not a substitute for medical advice. Clinical content is pending Medical Director review.",
-  ],
-  links: [{ title: "Breast health", href: "/screenings/breast-health/", text: "Explore related health information" }],
+  noReviewNote: true,
+  bullets: spaces.cervical.items,
+  links: [{ title: spaces.breast.title, href: "/screenings/breast-health/", text: spaces.breast.first }],
 };
 export const metadata: Metadata = pageMetadata(page);
 export default function Page() {

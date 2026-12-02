@@ -1,27 +1,112 @@
 import {
   ArrowUpRight,
-  HeartPulse,
-  Building2,
-  MessageCircle,
-  Users,
-  CalendarCheck,
-  Lightbulb,
   HeartHandshake,
+  HeartPulse,
+  Lightbulb,
   ShieldCheck,
-  Stethoscope,
   Sparkles,
+  Stethoscope,
+  Users,
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { whatsappHref } from "@/data/site";
-import { serviceImages } from "@/data/services";
+import { serviceImages, services } from "@/data/services";
 import { packages } from "@/data/packages";
-import { memberships, membershipNote } from "@/data/memberships";
 import { faqs } from "@/data/faqs";
+import { memberships } from "@/data/memberships";
 import { Reveal } from "@/components/reveal";
+import { StepsScroller } from "@/components/steps-scroller";
 import { TeamShowcase } from "@/components/team-showcase";
 import { HeroVisual } from "@/components/hero-visual";
 import "./home-premium.css";
+import "./pdf-content.css";
+
+// Content of this page (from shecanscan_draft.pdf)
+const hero = {
+  "title": "Because ‘’everything looks normal isn't an answer’’",
+  "lead": "Because your body deserves more than a rushed ten-minutes glance, experience deep-dive imaging ,hormone clarity and genuine attentive care in a space made to put you at ease."
+};
+const intro = {
+  "paragraphs": [
+    "SheCanScan is created by SheWings Healthcare as a dedicated women-focused cancer screening center.which helps to close the gaps between how women feel and how medicine listens .",
+    "For decades ,women have been conditioned to accept hurried appointments and surface-level answers-a standard of care that too often leaves subtle warning signs missed and health outcomes compromised. so we created shecanscan which aims to provide best medical service and attentive care at best with the formula of science , care, and lil bit of classiness because every royalty deserves the treatment that are rightfully theirs.",
+    "Our science works around making things easy for the women who feel complexity and troubled and none of these, because you deserve to understand your own body better than anyone ,that’s why we provide:"
+  ],
+  "list": [
+    "Clear information",
+    "Highly experienced doctors",
+    "Very attentive aesthetics",
+    "Informed choices",
+    "proper luxury which hugs you just right"
+  ],
+  "aside": "(because deep down all women are pookies at heart~)"
+};
+const whyExists = {
+  "kicker": "WHY SHECANSCAN EXISTS",
+  "title": "The Reality of Women’s Preventive Health in India",
+  "text": "Wellness is booming, yet preventive healthcare is still left behind. While modern women happily invest in spas, skincare, fitness, and self-care, they consistently delay the checkups that matter most,their breast and cervical screenings. The gap isn't a lack of care; it's the intimidating, clinical hospital experience.",
+  "stats": [
+    {
+      "value": "71.5 Cr+",
+      "label": "Women in India Today",
+      "text": "Massive underserved population needing accessible preventive care"
+    },
+    {
+      "value": "63 Lakh+",
+      "label": "Breast Cancer Burden",
+      "text": "Prevalence estimate across India, often caught too late"
+    },
+    {
+      "value": "1.3 Cr+",
+      "label": "Cervical Health Burden",
+      "text": "Women affected by cervical cancer & related conditions"
+    }
+  ],
+  "points": [
+    {
+      "label": "Why Women Delay Checkups:",
+      "text": "Fragmented diagnostic centers, fear of pain or radiation, lack of privacy, and rushed doctors who dismiss early symptoms."
+    },
+    {
+      "label": "The SheCanScan Shift:",
+      "text": "The challenge isn't treatment,it is early detection before cancer becomes life-threatening. By turning screening into a pampering, private, women-led experience, we turn fear into a ritual women actually look forward to."
+    }
+  ]
+};
+const gettingStarted = {
+  "title": "Getting started is simple.",
+  "steps": [
+    "open the website",
+    "choose your desired elite aesthetic package",
+    "provide information and enquire",
+    "Now wait-because your care starts with the right call at the right time!",
+    "(a secret: you can choose at what time we reach you!)shhhhhhh ;)"
+  ]
+};
+const authority = {
+  "kicker": "BACKED BY AUTHORITY & GRASSROOTS TRUST",
+  "title": "The SheWings Legacy & Clinical Leadership"
+};
+const spaces = {
+  "title": "Your Wellness, Your Way!",
+  "sub": "Interactive Guide to Our Screening Spaces",
+  "text": "Taking charge of your health shouldn't feel overwhelming. Explore our specialized care spaces below, each designed to be gentle, radiation-free, and 100% attention-led."
+};
+const packagesHead = {
+  "kicker": "CURATED CARE PACKAGES & MEMBERSHIPS",
+  "title": "Transparent, All-Inclusive Preventive Wellness",
+  "includedLabel": "What’s Included"
+};
+const membershipsHead = {
+  "title": "Year-Round Protection",
+  "text": "Annual Wellness Memberships are also available for year-round priority care:"
+};
+const finalCta = {
+  "title": "Ready to Put Yourself First?",
+  "text": "Together, we can create a future where early detection is effortless and prevention is the norm."
+};
+
 
 export function ButtonLink({
   href,
@@ -40,7 +125,16 @@ export function ButtonLink({
   );
 }
 
+const introIcons = [Lightbulb, Stethoscope, Sparkles, ShieldCheck, HeartHandshake];
+const statImages = [
+  "/hero/pastel-womens-health-clinic.png",
+  "/how%20it%20works/Receive%20Clear%20Information.webp",
+  "/our%20services/Warm%20Medical%20Consultation%20with%20Health%20Dashboard.webp",
+];
+const statIcons = [Users, HeartPulse, ShieldCheck];
+
 export function HomePage() {
+  const [main, add] = [packages.slice(0, 3), packages[3]];
   return (
     <main id="main">
       {/* HERO */}
@@ -51,29 +145,18 @@ export function HomePage() {
           <span className="blob blob-c" />
         </div>
         <div className="hero-copy">
-          <p className="eyebrow hero-in" style={{ ["--d" as string]: "0s" }}>
-            <span className="eyebrow-dot" /> WOMEN-FOCUSED PREVENTIVE HEALTHCARE
-          </p>
           <h1 className="hero-in" style={{ ["--d" as string]: "0.1s" }}>
-            Early Detection. <span className="grad-text">Better Outcomes.</span>{" "}
-            Healthier Lives.
+            Because <span className="grad-text">{hero.title.replace("Because ", "")}</span>
           </h1>
           <p className="lead hero-in" style={{ ["--d" as string]: "0.2s" }}>
-            A more considered approach to women’s preventive health—built around
-            clear information, respectful care and informed choices.
+            {hero.lead}
           </p>
           <div className="hero-actions hero-in" style={{ ["--d" as string]: "0.3s" }}>
-            <ButtonLink href={whatsappHref("Hello, I would like to learn about SheCanScan.")}>
-              Start a conversation
-            </ButtonLink>
-            <ButtonLink href="/screenings/" secondary>
-              Explore screenings
+            <ButtonLink href="/book-appointment/">Book your slot</ButtonLink>
+            <ButtonLink href={whatsappHref()} secondary>
+              WhatsApp us
             </ButtonLink>
           </div>
-          <p className="hero-foot hero-in" style={{ ["--d" as string]: "0.4s" }}>
-            <span className="status-dot" /> Our center is under construction.
-            Enquiries do not confirm an appointment.
-          </p>
         </div>
 
         <HeroVisual
@@ -85,305 +168,89 @@ export function HomePage() {
         />
       </section>
 
-      {/* QUICK ACTIONS */}
-      <Reveal className="hx-quick">
-        {[
-          { icon: CalendarCheck, title: "Book your slot", text: "Pick a date and time that suits you", href: "/book-appointment/" },
-          { icon: MessageCircle, title: "Chat on WhatsApp", text: "Quick answers from our team", href: whatsappHref("Hello, I would like to learn about SheCanScan.") },
-          { icon: Stethoscope, title: "Explore screenings", text: "Breast and cervical health", href: "/screenings/" },
-        ].map(({ icon: Icon, title, text, href }) => (
-          <Link className="hx-quick-item" href={href} key={title}>
-            <span className="hx-quick-icon"><Icon size={22} /></span>
-            <span className="hx-quick-text"><strong>{title}</strong><small>{text}</small></span>
-            <ArrowUpRight className="hx-quick-arrow" size={18} />
-          </Link>
-        ))}
-      </Reveal>
-
       {/* INTRO */}
       <Reveal className="section hx-intro">
         <div className="hx-intro-media">
           <div className="hx-arch">
-            <Image src="/our%20services/Warm%20Wellness%20Consultation.webp" alt="A caring consultation at SheCanScan" fill sizes="(max-width: 900px) 90vw, 520px" unoptimized />
+            <Image src="/our%20services/Warm%20Wellness%20Consultation.webp" alt="" fill sizes="(max-width: 900px) 90vw, 520px" unoptimized />
           </div>
-          <span className="hx-float hx-float-a"><Sparkles size={16} /> Respectful guidance</span>
-          <span className="hx-float hx-float-b"><ShieldCheck size={16} /> Informed choices</span>
         </div>
         <div className="hx-intro-copy">
-          <p className="eyebrow">A DIFFERENT KIND OF CARE</p>
-          <h2>
-            Health conversations that begin with <em>you.</em>
-          </h2>
-          <p className="hx-intro-text">
-            SheCanScan is being created by SheWings Healthcare as a dedicated
-            women-focused cancer screening center. Our aim is to make preventive
-            health feel easier to approach, with clear explanations, thoughtful
-            guidance and space for your questions.
-          </p>
+          {intro.paragraphs.map((p) => (
+            <p className="pdf-text" key={p}>{p}</p>
+          ))}
           <div className="hx-pillars">
-            {[
-              { icon: Lightbulb, title: "Clear information", text: "Plain, jargon-free explanations." },
-              { icon: HeartHandshake, title: "Respectful care", text: "Guidance that listens first." },
-              { icon: ShieldCheck, title: "Informed choices", text: "You decide the next step." },
-            ].map(({ icon: Icon, title, text }) => (
-              <div className="hx-pillar" key={title}>
-                <span><Icon size={20} /></span>
-                <div><h3>{title}</h3><p>{text}</p></div>
-              </div>
-            ))}
+            {intro.list.map((title, i) => {
+              const Icon = introIcons[i];
+              return (
+                <div className="hx-pillar" key={title}>
+                  <span><Icon size={20} /></span>
+                  <div><h3>{title}</h3></div>
+                </div>
+              );
+            })}
           </div>
+          <p className="pdf-aside">{intro.aside}</p>
           <ButtonLink href="/about/">About SheCanScan</ButtonLink>
         </div>
       </Reveal>
 
-      {/* GETTING STARTED */}
-      <section className="section steps-section">
-        <Reveal className="steps-head">
-          <p className="eyebrow">HOW IT WORKS</p>
-          <h2>Getting started is simple.</h2>
-          <p className="section-sub">Our center is getting ready. For now, the first step is a conversation.</p>
-        </Reveal>
-        <div className="how-grid">
-          {[
-            {
-              icon: MessageCircle,
-              title: "Reach out",
-              text: "Message us on WhatsApp, call or send an email, whichever is easiest for you.",
-              images: ["/how%20it%20works/Pastel%20Healthcare%20Messaging%20on%20Smartphone.webp"],
-            },
-            {
-              icon: Users,
-              title: "Talk with our team",
-              text: "Ask your questions and register your interest at your own pace.",
-              images: [
-                "/how%20it%20works/Warm%20Welcome%20at%20the%20Pastel%20Clinic%20Reception.webp",
-                "/how%20it%20works/Discuss%20Screening%20Options%20with%20a%20Doctor.webp",
-                "/how%20it%20works/Receive%20Clear%20Information.webp",
-              ],
-            },
-            {
-              icon: CalendarCheck,
-              title: "Choose your next step",
-              text: "Enquiries do not confirm an appointment. You decide what happens next.",
-              images: ["/how%20it%20works/Plan%20a%20Visit%20When%20the%20Center%20Opens.webp"],
-            },
-          ].map(({ icon: Icon, title, text, images }, i) => (
-            <Reveal key={title} delay={i * 0.12}>
-              <article className="how-card">
-                <div className={images.length > 1 ? "how-photo how-photo-collage" : "how-photo"}>
-                  <div className="how-photo-main">
-                    <Image src={images[0]} alt="" fill sizes="(max-width: 700px) 88vw, 34vw" unoptimized />
-                  </div>
-                  {images.length > 1 && (
-                    <div className="how-photo-stack" aria-hidden="true">
-                      {images.slice(1).map((image) => (
-                        <div className="how-photo-mini" key={image}>
-                          <Image src={image} alt="" fill sizes="120px" unoptimized />
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                  <span className="how-num">{`0${i + 1}`}</span>
-                </div>
-                <div className="how-card-body">
-                  <span className="how-icon"><Icon size={21} /></span>
-                  <div>
-                    <span className="how-step-label">STEP 0{i + 1}</span>
-                    <h3>{title}</h3>
-                    <p>{text}</p>
-                  </div>
-                </div>
-              </article>
-            </Reveal>
-          ))}
-        </div>
-      </section>
-
-      {/* PACKAGES */}
-      <section className="section pk">
-        <Reveal className="pk-head">
-          <p className="eyebrow">PLANNING YOUR NEXT STEP</p>
-          <h2>
-            Options designed around <em>your needs.</em>
-          </h2>
-          <p className="section-sub">
-            Package and membership details are still being finalized.
-          </p>
-        </Reveal>
-
-        <div className="pk-grid">
-          {packages.slice(0, 3).map((pkg, i) => (
-            <Reveal className="pk-cell" delay={i * 0.12} key={pkg.name}>
-              <article className={i === 1 ? "pk-card pk-card-featured" : "pk-card"}>
-                <span className="pk-index">{`0${i + 1}`}</span>
-                {i === 1 && <span className="pk-flag">Featured option</span>}
-                <p className="pk-label">Screening package</p>
-                <h3>{pkg.name}</h3>
-                <p className="pk-price">
-                  <span>₹</span>
-                  {pkg.price.replace("₹", "")}
-                </p>
-                <p className="pk-note">{pkg.note}</p>
-                <Link className="pk-btn" href="/contact/">
-                  Ask for details <ArrowUpRight size={17} />
-                </Link>
-              </article>
-            </Reveal>
-          ))}
-        </div>
-
-        <div className="pk-extra">
-          {packages.slice(3).map((pkg, i) => (
-            <Reveal className="pk-cell" delay={i * 0.1} key={pkg.name}>
-              <article className="pk-extra-card">
-                <span className="pk-extra-icon">{i === 0 ? <HeartPulse size={24} /> : <Sparkles size={24} />}</span>
-                <div className="pk-extra-body">
-                  <h3>{pkg.name}</h3>
-                  <p>{pkg.note}</p>
-                </div>
-                <div className="pk-extra-side">
-                  <strong className={pkg.price.startsWith("₹") ? "" : "pk-tbc"}>{pkg.price}</strong>
-                  <Link href="/contact/">
-                    Ask for details <ArrowUpRight size={15} />
-                  </Link>
-                </div>
-              </article>
-            </Reveal>
-          ))}
-        </div>
-
-        <Reveal className="pk-help">
-          <div>
-            <h3>Not sure which option fits you?</h3>
-            <p>Talk to our team and we will help you understand your choices, with no pressure.</p>
-          </div>
-          <ButtonLink href={whatsappHref("Hello, I would like help choosing a SheCanScan option.")}>
-            Ask on WhatsApp
-          </ButtonLink>
-        </Reveal>
-        <p className="medical-note">
-          Prices and inclusions are unverified planning information and require
-          approval before public launch.
-        </p>
-      </section>
-
-      {/* WHY */}
+      {/* WHY SHECANSCAN EXISTS */}
       <section className="section wy">
         <div className="wy-grid">
           <Reveal className="wy-hero">
-            <p className="eyebrow">WHY SHECANSCAN</p>
-            <h2>
-              A calmer, clearer way to engage with <em>preventive health.</em>
-            </h2>
-            <span className="wy-badge">
-              <HeartPulse size={18} /> Care with intention
-            </span>
+            <p className="eyebrow">{whyExists.kicker}</p>
+            <h2>{whyExists.title}</h2>
+            <p className="pdf-hero-text">{whyExists.text}</p>
             <div className="wy-hero-img">
               <Image src="/hero/Pastel Lavender Medical Scanner.png" alt="" fill sizes="(max-width: 960px) 80vw, 420px" unoptimized />
             </div>
           </Reveal>
 
           <div className="wy-cards">
-            {[
-              { icon: HeartHandshake, title: "Women-focused center", text: "A dedicated center currently in development by SheWings Healthcare.", image: "/hero/pastel-womens-health-clinic.png" },
-              { icon: Lightbulb, title: "Informed conversations", text: "Information designed to support informed conversations.", image: "/how%20it%20works/Receive%20Clear%20Information.webp" },
-              { icon: ShieldCheck, title: "Qualified professionals", text: "Screening choices discussed with qualified professionals.", image: "/our%20services/Warm%20Medical%20Consultation%20with%20Health%20Dashboard.webp" },
-            ].map(({ icon: Icon, title, text, image }, i) => (
-              <Reveal className="wy-cell" delay={i * 0.1} key={title}>
-                <article className="wy-card">
-                  <div className="wy-card-img">
-                    <Image src={image} alt="" fill sizes="(max-width: 640px) 90vw, 200px" unoptimized />
-                  </div>
-                  <div className="wy-card-body">
-                    <div className="wy-card-top">
-                      <span className="wy-icon"><Icon size={22} /></span>
-                      <span className="wy-num">{`0${i + 1}`}</span>
+            {whyExists.stats.map((s, i) => {
+              const Icon = statIcons[i];
+              return (
+                <Reveal className="wy-cell" delay={i * 0.1} key={s.label}>
+                  <article className="wy-card">
+                    <div className="wy-card-img">
+                      <Image src={statImages[i]} alt="" fill sizes="(max-width: 640px) 90vw, 200px" unoptimized />
                     </div>
-                    <h3>{title}</h3>
-                    <p>{text}</p>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-        <p className="wy-note">
-          “India’s First All Women Cancer Screening Center” is brand-supplied
-          positioning and has not been independently verified.
-        </p>
-      </section>
-
-      {/* SERVICES MARQUEE */}
-      <section className="section services-section" id="our-services" aria-labelledby="services-heading">
-        <Reveal className="section-top">
-          <div>
-            <p className="eyebrow">OUR SERVICES</p>
-            <h2 id="services-heading">Start with what matters to you.</h2>
-          </div>
-          <Link className="text-link" href="/screenings/">
-            View all screening information <ArrowUpRight size={16} />
-          </Link>
-        </Reveal>
-        <div className="services-marquee" aria-label="Explore our health information topics">
-          <div className="services-marquee-track">
-            {[false, true].map((isDuplicate) => (
-              <div className="services-marquee-group" key={String(isDuplicate)} aria-hidden={isDuplicate}>
-                {serviceImages.map((item, i) => (
-                  <article
-                    className="service-marquee-card"
-                    key={item.image}
-                    tabIndex={isDuplicate ? -1 : undefined}
-                  >
-                    <div className="service-marquee-image">
-                      <Image src={item.image} alt={item.title} fill sizes="(max-width: 700px) 78vw, 420px" unoptimized />
-                      <span className="service-image-number">{String(i + 1).padStart(2, "0")}</span>
-                      <span className="service-image-title">{item.title}</span>
+                    <div className="wy-card-body">
+                      <div className="wy-card-top">
+                        <span className="wy-icon"><Icon size={22} /></span>
+                        <span className="wy-num">{`0${i + 1}`}</span>
+                      </div>
+                      <h3 className="wy-stat">{s.value}</h3>
+                      <p><strong className="wy-label">{s.label}</strong>{s.text}</p>
                     </div>
                   </article>
-                ))}
-              </div>
-            ))}
+                </Reveal>
+              );
+            })}
           </div>
         </div>
-      </section>
-
-      {/* MEMBERSHIPS */}
-      <section className="section hx-tiers-section">
-        <Reveal className="section-top">
-          <div>
-            <p className="eyebrow">ONGOING PREVENTIVE CARE</p>
-            <h2>Explore planned memberships.</h2>
-            <p className="section-sub">{membershipNote}</p>
-          </div>
-          <Link className="text-link" href="/memberships/">
-            View membership plans <ArrowUpRight size={16} />
-          </Link>
-        </Reveal>
-        <div className="hx-tiers">
-          {memberships.map((m, i) => (
-            <Reveal key={m.name} delay={i * 0.1}>
-              <article className={m.highlight ? "hx-tier hx-tier-featured" : "hx-tier"}>
-                {m.highlight && <span className="hx-tier-ribbon">Most popular</span>}
-                <span className="hx-tier-tag">Planned option</span>
-                <h3>{m.name}</h3>
-                <p className="hx-tier-term">{m.term}</p>
-                <p className="hx-tier-price">{m.price}</p>
-                <Link className="hx-tier-link" href="/memberships/">
-                  Ask for details <ArrowUpRight size={16} />
-                </Link>
-              </article>
-            </Reveal>
+        <Reveal className="pdf-duo">
+          {whyExists.points.map((p) => (
+            <div key={p.label}>
+              <strong>{p.label}</strong>
+              <p>{p.text}</p>
+            </div>
           ))}
-        </div>
+        </Reveal>
       </section>
 
-      {/* TEAM */}
+      {/* GETTING STARTED (horizontal scroll) */}
+      <section className="section steps-section">
+        <StepsScroller title={gettingStarted.title} steps={gettingStarted.steps} />
+      </section>
+
+      {/* BACKED BY AUTHORITY / TEAM */}
       <section className="section team-section">
         <Reveal className="section-top">
           <div>
-            <p className="eyebrow">THE PEOPLE BEHIND THE MISSION</p>
-            <h2>Care is personal.</h2>
-            <p className="section-sub">Tap a photo to open the full profile.</p>
+            <p className="eyebrow">{authority.kicker}</p>
+            <h2>{authority.title}</h2>
           </div>
           <Link className="text-link" href="/our-team/">
             Meet the team <ArrowUpRight size={16} />
@@ -394,23 +261,112 @@ export function HomePage() {
         </Reveal>
       </section>
 
-      {/* CORPORATE */}
-      <Reveal>
-        <section className="corporate-cta">
+      {/* SCREENING SPACES */}
+      <section className="section services-section" id="our-services">
+        <Reveal className="section-top">
           <div>
-            <Building2 size={30} />
-            <p className="eyebrow">FOR ORGANISATIONS</p>
-            <h2>Bring thoughtful health conversations to your workplace.</h2>
-            <p>Discuss a women’s wellness initiative tailored to your organisation.</p>
+            <h2>{spaces.title}</h2>
+            <p className="section-sub">{spaces.sub}</p>
+            <p className="pdf-section-text">{spaces.text}</p>
           </div>
-          <ButtonLink href="/corporate-wellness/">Corporate wellness enquiries</ButtonLink>
-        </section>
-      </Reveal>
+        </Reveal>
+        <Reveal className="pdf-space-grid">
+          {services.map((s) => (
+            <Link className="pdf-space" href={s.href} key={s.title}>
+              <h3>{s.title}</h3>
+              <p>{s.text}</p>
+              <span className="text-link">Learn more <ArrowUpRight size={16} /></span>
+            </Link>
+          ))}
+        </Reveal>
+        <div className="services-marquee" aria-hidden="true" style={{ marginTop: 40 }}>
+          <div className="services-marquee-track">
+            {[false, true].map((isDuplicate) => (
+              <div className="services-marquee-group" key={String(isDuplicate)}>
+                {serviceImages.map((item) => (
+                  <article className="service-marquee-card services-marquee-card-plain" key={item.image}>
+                    <div className="service-marquee-image">
+                      <Image src={item.image} alt="" fill sizes="(max-width: 700px) 78vw, 420px" unoptimized />
+                    </div>
+                  </article>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PACKAGES */}
+      <section className="section pk">
+        <Reveal className="pk-head">
+          <p className="eyebrow">{packagesHead.kicker}</p>
+          <h2>{packagesHead.title}</h2>
+        </Reveal>
+
+        <div className="pk-grid">
+          {main.map((pkg, i) => (
+            <Reveal className="pk-cell" delay={i * 0.12} key={pkg.name}>
+              <article className={i === 1 ? "pk-card pk-card-featured" : "pk-card"}>
+                <span className="pk-index">{`0${i + 1}`}</span>
+                <p className="pk-label">{pkg.tier}</p>
+                <h3>{pkg.name}</h3>
+                <p className="pk-price">
+                  <span>₹</span>
+                  {pkg.price.replace("₹", "")}
+                </p>
+                <p className="pk-note">{pkg.note}</p>
+                <Link className="pk-btn" href="/packages/">
+                  {packagesHead.includedLabel} <ArrowUpRight size={17} />
+                </Link>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+
+        <div className="pk-extra">
+          <Reveal className="pk-cell">
+            <article className="pk-extra-card">
+              <span className="pk-extra-icon"><HeartPulse size={24} /></span>
+              <div className="pk-extra-body">
+                <h3>{add.name} {add.tier}</h3>
+                <p>{add.note}</p>
+              </div>
+              <div className="pk-extra-side">
+                <strong>{add.price}</strong>
+              </div>
+            </article>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* MEMBERSHIPS */}
+      <section className="section hx-tiers-section">
+        <Reveal className="section-top">
+          <div>
+            <h2>{membershipsHead.title}</h2>
+            <p className="section-sub">{membershipsHead.text}</p>
+          </div>
+          <Link className="text-link" href="/memberships/">
+            Memberships <ArrowUpRight size={16} />
+          </Link>
+        </Reveal>
+        <div className="hx-tiers">
+          {memberships.map((m, i) => (
+            <Reveal key={m.name} delay={i * 0.1}>
+              <article className={m.id === "gold" ? "hx-tier hx-tier-featured" : "hx-tier"}>
+                <h3>{m.name}</h3>
+                <p className="hx-tier-term">{m.term}</p>
+                <p className="hx-tier-price">{m.price}</p>
+                {m.extra && <p className="hx-tier-term">{m.extra}</p>}
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </section>
 
       {/* FAQ */}
       <section className="section faq-section">
         <Reveal>
-          <p className="eyebrow">GOOD TO KNOW</p>
           <h2>Frequently asked questions</h2>
         </Reveal>
         <div className="faq-list">
@@ -432,25 +388,17 @@ export function HomePage() {
       <Reveal>
         <section className="final-cta">
           <div>
-            <p className="eyebrow">WE’RE GETTING READY</p>
-            <h2>Have a question? We’re listening.</h2>
-            <p>
-              Reach out to learn more or register your interest while our center
-              is under construction.
-            </p>
+            <h2>{finalCta.title}</h2>
+            <p>{finalCta.text}</p>
           </div>
           <div className="hero-actions">
-            <ButtonLink href={whatsappHref()}>WhatsApp us</ButtonLink>
-            <ButtonLink href="/contact/" secondary>
-              Contact details
+            <ButtonLink href="/book-appointment/">Book your slot</ButtonLink>
+            <ButtonLink href={whatsappHref()} secondary>
+              WhatsApp us
             </ButtonLink>
           </div>
         </section>
       </Reveal>
-      <p className="review-banner">
-        Medical content on this website must be reviewed by the Medical Director
-        before launch.
-      </p>
     </main>
   );
 }

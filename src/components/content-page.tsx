@@ -5,6 +5,7 @@ import { BookingForm } from "@/components/booking-form";
 import { Reveal } from "@/components/reveal";
 import { GlowCard, GlowLink } from "@/components/fx";
 import { TeamShowcase } from "@/components/team-showcase";
+import "./pdf-content.css";
 import { PageHero, type HeroKind, type Tone } from "@/components/page-hero";
 
 export type ContentPageData = {
@@ -15,6 +16,8 @@ export type ContentPageData = {
   hero: HeroKind;
   tone: Tone;
   body?: string[];
+  bullets?: { label: string; text: string }[];
+  noReviewNote?: boolean;
   form?: boolean;
   featuredForm?: boolean;
   teamShowcase?: boolean;
@@ -27,7 +30,7 @@ export type ContentPageData = {
   };
   kind?: "general" | "corporate" | "appointment";
   links?: { title: string; href: string; text: string }[];
-  cards?: { title: string; price: string; note: string }[];
+  cards?: { title: string; tier?: string; price: string; note: string; label?: string }[];
 };
 
 
@@ -86,15 +89,26 @@ export function ContentPage({ page }: { page: ContentPageData }) {
             {page.body.map((paragraph, i) => <p key={i}>{paragraph}</p>)}
           </Reveal>
         ) : null}
+        {page.bullets && (
+          <Reveal>
+            <ul className="pdf-bullets">
+              {page.bullets.map((b) => (
+                <li key={b.label}><strong>{b.label}</strong> {b.text}</li>
+              ))}
+            </ul>
+          </Reveal>
+        )}
         {page.teamShowcase && <Reveal className="team-anchor"><div id="team" /><TeamShowcase /></Reveal>}
         {page.cards && (
           <div className="price-grid">
             {page.cards.map((card, i) => (
               <Reveal key={card.title} delay={i * 0.08}>
                 <GlowCard className="price-card">
-                  <span className="card-kicker">{String(i + 1).padStart(2, "0")} / PLANNED OPTION</span>
+                  <span className="card-kicker">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{card.title}</h3>
-                  <p className={card.price.startsWith("₹") ? "price" : "price price-text"}>{card.price}</p>
+                  {card.tier && <p>{card.tier}</p>}
+                  <p className={card.price.includes("₹") ? "price" : "price price-text"}>{card.price}</p>
+                  {card.label && <span className="card-kicker">{card.label}</span>}
                   <p>{card.note}</p>
                   <Link href="/contact/" className="card-link">
                     Ask for details <ArrowUpRight size={16} />
@@ -174,10 +188,12 @@ export function ContentPage({ page }: { page: ContentPageData }) {
             })}
           </div>
         </Reveal>
-        <p className="review-banner">
-          Information on this page is general and may require Medical Director
-          or business approval before launch.
-        </p>
+        {!page.noReviewNote && (
+          <p className="review-banner">
+            Information on this page is general and may require Medical Director
+            or business approval before launch.
+          </p>
+        )}
       </section>
     </main>
   );

@@ -48,6 +48,7 @@ export type HeroPage = {
   intro: string;
   hero: HeroKind;
   tone: Tone;
+  hideVisual?: boolean;
 };
 
 type Layout = "split" | "reverse" | "center" | "banner" | "compact";
@@ -159,7 +160,7 @@ function Actions({ kind }: { kind: HeroKind }) {
 /* ---------- Visuals ---------- */
 
 function StoryVisual() {
-  const chips = ["Clear information", "Respectful care", "Informed choices"];
+  const chips = ["Clear information", "Highly experienced doctors", "Informed choices"];
   return (
     <div className="pv pv-story" aria-hidden="true">
       <span className="ring ring-1" />
@@ -185,7 +186,7 @@ function TopicsVisual() {
       {services.map((s, i) => (
         <Link href={s.href} key={s.title} className={`topic-card topic-${i + 1}`}>
           <span className="topic-icon">{i === 0 ? <RibbonMark size={26} /> : <ShieldCheck size={26} />}</span>
-          <small>0{i + 1} / TOPIC</small>
+          <small>0{i + 1}</small>
           <strong>{s.title}</strong>
           <span className="topic-go">
             Read more <ArrowUpRight size={15} />
@@ -221,10 +222,10 @@ function ReminderVisual() {
 function PricingVisual() {
   const list = packages.slice(0, 3);
   return (
-    <div className="pv pv-pricing" aria-label="Planned package options">
+    <div className="pv pv-pricing" aria-label="Packages">
       {list.map((p, i) => (
         <div className={`fan-card fan-${i + 1}`} key={p.name}>
-          <small>{String(i + 1).padStart(2, "0")} / PLANNED</small>
+          <small>{String(i + 1).padStart(2, "0")}</small>
           <strong>{p.name}</strong>
           <span className={p.price.startsWith("₹") ? "fan-price" : "fan-price fan-price-text"}>{p.price}</span>
           <i />
@@ -391,11 +392,13 @@ export function PageHero({ page }: { page: HeroPage }) {
       <div className="page-hero-copy">
         <Crumbs slug={page.slug} />
         {page.hero === "legal" && <LegalVisual slug={page.slug} />}
-        <p className="eyebrow hero-in" style={{ ["--d" as string]: "0.05s" }}>
-          <span className="eyebrow-dot" /> {page.kicker}
-        </p>
+        {page.kicker && (
+          <p className="eyebrow hero-in" style={{ ["--d" as string]: "0.05s" }}>
+            <span className="eyebrow-dot" /> {page.kicker}
+          </p>
+        )}
         <h1 className="hero-in" style={{ ["--d" as string]: "0.12s" }}>{page.title}</h1>
-        <p className="lead hero-in" style={{ ["--d" as string]: "0.22s" }}>{page.intro}</p>
+        {page.intro && <p className="lead hero-in" style={{ ["--d" as string]: "0.22s" }}>{page.intro}</p>}
         <Actions kind={page.hero} />
       </div>
 
@@ -404,7 +407,7 @@ export function PageHero({ page }: { page: HeroPage }) {
       {page.hero === "reminders" && <ReminderVisual />}
       {page.hero === "pricing" && <PricingVisual />}
       {page.hero === "tiers" && <TiersVisual />}
-      {page.hero === "team" && <TeamVisual />}
+      {page.hero === "team" && !page.hideVisual && <TeamVisual />}
       {page.hero === "workplace" && <WorkplaceVisual />}
       {page.hero === "network" && <NetworkVisual />}
       {page.hero === "contact" && <ContactVisual />}

@@ -53,7 +53,7 @@ export function TeamShowcase() {
             </div>
             <div className="team-tile-info">
               <h3>{t.name}</h3>
-              <p>{t.description}</p>
+              {t.role && <p>{t.role}</p>}
               <span className="team-tile-cta">View profile</span>
             </div>
           </button>
@@ -102,10 +102,8 @@ export function TeamShowcase() {
                   <span className="eyebrow-dot" /> {String(active + 1).padStart(2, "0")} / {String(team.length).padStart(2, "0")} · OUR TEAM
                 </p>
                 <h2>{person.name}</h2>
-                <p className="modal-desc">{person.description}</p>
-                <p className="modal-note">
-                  Qualifications, role and biography will be added here once they are verified and approved.
-                </p>
+                {person.role && <p className="modal-desc"><strong>{person.role}</strong></p>}
+                {person.description && <p className="modal-desc">{person.description}</p>}
                 <div className="modal-actions">
                   <a
                     className="button"
