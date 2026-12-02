@@ -137,9 +137,25 @@ export default function AboutPage() {
       </section>
 
       {/* Founder's POV */}
-      <section className="about-shecanscan">
-        <div className="about-shecanscan-inner about-text-only">
-          <div className="about-shecanscan-content">
+      <section className="about-founder">
+        <div className="about-founder-inner">
+          <figure className="about-founder-photo">
+            <div className="about-founder-image">
+              <Image
+                src="/doctor/madan-mohit-bhardwaj.jpeg"
+                alt="Madan Mohit Bhardwaj, Founder & Chairman of SheCanScan"
+                fill
+                sizes="(max-width: 700px) 100vw, 40vw"
+                className="about-founder-image-file"
+              />
+            </div>
+            <figcaption>
+              <strong>Madan Mohit Bhardwaj</strong>
+              <span>Founder & Chairman</span>
+            </figcaption>
+          </figure>
+
+          <div className="about-founder-content">
             <span className="about-eyebrow">{founder.kicker}</span>
             <p className="pdf-founder-quote">{founder.quote}</p>
             {founder.paragraphs.map((p) => (
