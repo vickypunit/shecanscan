@@ -79,6 +79,11 @@ export default function AboutPage() {
     <main className="about-page">
       {/* Hero */}
       <section className="about-hero">
+        <div className="about-hero-bg" aria-hidden="true">
+          <span className="blob blob-a" />
+          <span className="blob blob-b" />
+          <span className="blob blob-c" />
+        </div>
         <div className="about-hero-inner">
           <div className="about-hero-content">
             <h1>{aboutHero.title}</h1>

@@ -2,16 +2,15 @@
 /* ===== About Page ===== */
 
 .about-page {
-  --pink: #ed2470;
-  --navy: #211b40;
-  --muted: #777491;
-  --border: #eee1f1;
+  --pink: var(--rose);
+  --navy: var(--fg);
+  --about-muted: var(--muted);
 
   width: 100%;
   min-height: 70vh;
   overflow-x: clip;
   color: var(--navy);
-  background: #fffafd;
+  background: var(--bg);
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -24,11 +23,31 @@
 /* ===== Hero Section ===== */
 
 .about-hero {
-  background: linear-gradient(
-    120deg,
-    #fff7fa 0%,
-    #f5edff 100%
-  );
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(120deg, color-mix(in srgb, var(--rose-soft) 48%, var(--bg)), color-mix(in srgb, var(--plum-soft) 52%, var(--bg)));
+}
+
+.about-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent);
+  mask-image: linear-gradient(180deg, #000 70%, transparent);
+}
+
+.about-hero-bg .blob-a {
+  background: var(--rose-soft);
+}
+
+.about-hero-bg .blob-b {
+  background: var(--plum-soft);
+}
+
+.about-hero-bg .blob-c {
+  background: color-mix(in srgb, var(--rose) 12%, transparent);
 }
 
 .about-hero-inner {
@@ -71,7 +90,7 @@
 .about-hero-content > p {
   max-width: 520px;
   margin: 0 0 30px;
-  color: var(--muted);
+  color: var(--about-muted);
   font-size: 16px;
   line-height: 1.85;
 }
@@ -85,8 +104,8 @@
   padding: 15px 28px;
   border-radius: 50px;
   color: #fff;
-  background: linear-gradient(110deg, #f1377b, #e50d61);
-  box-shadow: 0 12px 25px rgb(233 30 99 / 20%);
+  background: var(--grad);
+  box-shadow: 0 12px 25px color-mix(in srgb, var(--rose) 20%, transparent);
   font-size: 15px;
   font-weight: 700;
   text-decoration: none;
@@ -104,8 +123,8 @@
   min-height: 470px;
   overflow: hidden;
   border-radius: 26px;
-  background: #f9e5f0;
-  box-shadow: 0 20px 55px rgb(61 36 79 / 12%);
+  background: var(--rose-soft);
+  box-shadow: var(--shadow-md);
 }
 
 .about-doctor-image {
@@ -118,7 +137,7 @@
 .about-shecanscan {
   width: 100%;
   padding: 75px 24px;
-  background: #fffafd;
+  background: var(--bg);
 }
 
 .about-shecanscan-inner.about-text-only {
@@ -156,7 +175,7 @@
 .about-text-only .about-shecanscan-content > p {
   max-width: 1000px;
   margin: 0 0 18px;
-  color: var(--muted);
+  color: var(--about-muted);
   font-size: 16px;
   line-height: 1.9;
 }
@@ -185,14 +204,14 @@
   place-items: center;
   border-radius: 50%;
   color: var(--pink);
-  background: #ffe5f0;
+  background: var(--rose-soft);
   font-size: 13px;
   font-weight: bold;
 }
 
 .about-text-only .about-feature p {
   margin: 2px 0 0;
-  color: #39324f;
+  color: var(--fg);
   font-size: 13px;
   line-height: 1.6;
 }
@@ -205,7 +224,7 @@
   padding: 18px 20px;
   border-left: 3px solid var(--pink);
   border-radius: 0 12px 12px 0;
-  background: #fff0f6;
+  background: var(--rose-soft);
 }
 
 .about-text-only .about-shecanscan-mission h3 {
@@ -217,7 +236,7 @@
 
 .about-text-only .about-shecanscan-mission p {
   margin: 0;
-  color: var(--muted);
+  color: var(--about-muted);
   font-size: 13px;
   line-height: 1.8;
 }
@@ -227,7 +246,7 @@
 .about-founder {
   width: 100%;
   padding: 95px 24px;
-  background: linear-gradient(135deg, #fff6fa 0%, #f7f1ff 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--rose-soft) 48%, var(--bg)), color-mix(in srgb, var(--plum-soft) 52%, var(--bg)));
 }
 
 .about-founder-inner {
@@ -243,10 +262,10 @@
   position: relative;
   margin: 0;
   padding: 14px;
-  border: 1px solid rgb(237 36 112 / 10%);
+  border: 1px solid color-mix(in srgb, var(--rose) 18%, var(--border));
   border-radius: 30px;
-  background: rgb(255 255 255 / 78%);
-  box-shadow: 0 24px 70px rgb(61 36 79 / 12%);
+  background: var(--card-glass);
+  box-shadow: var(--shadow-md);
 }
 
 .about-founder-image {
@@ -255,7 +274,7 @@
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: 20px;
-  background: #eee7ef;
+  background: var(--bg-soft);
 }
 
 .about-founder-image-file {
@@ -303,7 +322,7 @@
 .about-founder-content > p:not(.pdf-founder-quote) {
   max-width: 760px;
   margin: 0 0 18px;
-  color: var(--muted);
+  color: var(--about-muted);
   font-size: 16px;
   line-height: 1.9;
 }
