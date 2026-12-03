@@ -93,7 +93,14 @@ export function TeamShowcase() {
                     exit={{ opacity: 0 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <Image src={person.image} alt={`Photo of ${person.name}`} width={900} height={900} unoptimized />
+                    <Image
+                      className="team-profile-image"
+                      src={person.image}
+                      alt={`Photo of ${person.name}`}
+                      width={900}
+                      height={900}
+                      unoptimized
+                    />
                   </motion.div>
                 </AnimatePresence>
               </div>
