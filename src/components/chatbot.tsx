@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, RotateCcw, Send, Sparkles, X } from "lucide-react";
+import { ArrowUpRight, RotateCcw, Send, X } from "lucide-react";
 import knowledge from "@/data/chatbot-knowledge.json";
 import { isMedicalAdviceRequest, matchSmallTalk } from "@/lib/smalltalk";
 import { medicalSafetyReply } from "@/data/smalltalk";
@@ -145,7 +146,15 @@ export function Chatbot() {
       {open && (
         <section className="chatbot-panel" role="dialog" aria-modal="false" aria-labelledby="chatbot-title">
           <header className="chatbot-header">
-            <span className="chatbot-avatar"><Sparkles size={19} /></span>
+            <span className="chatbot-avatar">
+              <Image
+                src="/agent/Friendly%20Pink%20Chatbot%20Agent.png"
+                alt=""
+                width={42}
+                height={42}
+                unoptimized
+              />
+            </span>
             <div className="chatbot-heading">
               <h2 id="chatbot-title">Sia <span>· SheCanScan Assistant</span></h2>
               <p><span className="chatbot-status" /> Here to help</p>
@@ -222,18 +231,13 @@ export function Chatbot() {
           <X size={23} />
         ) : (
           <span className="chatbot-girl" aria-hidden="true">
-            <svg viewBox="0 0 64 64" role="presentation">
-              <circle cx="32" cy="32" r="32" fill="#fff0f6" />
-              <path d="M12 61c1-12 8-19 20-19s19 7 20 19" fill="#8a5bd1" />
-              <path d="M20 28c0-13 5-20 13-20 10 0 15 8 14 22l-3 15H20z" fill="#38234f" />
-              <path d="M23 27c0-9 4-14 11-14s11 5 11 14v8c0 8-5 13-11 13s-11-5-11-13z" fill="#f1bf9f" />
-              <path d="M22 28c1-11 5-17 13-17 7 0 11 5 12 13-5-1-8-4-10-8-3 5-8 9-15 12" fill="#38234f" />
-              <circle cx="30" cy="32" r="1.2" fill="#38234f" />
-              <circle cx="39" cy="32" r="1.2" fill="#38234f" />
-              <path d="M31 39c2 2 5 2 7 0" fill="none" stroke="#a34f65" strokeLinecap="round" strokeWidth="1.5" />
-              <path d="m27 44 5 5 5-5" fill="#fff" />
-              <path d="M32 49v12" stroke="#d8c6f5" strokeWidth="2" />
-            </svg>
+            <Image
+              src="/agent/Friendly%20Pink%20Chatbot%20Agent.png"
+              alt=""
+              width={62}
+              height={62}
+              unoptimized
+            />
             <span className="chatbot-wave">👋</span>
           </span>
         )}
