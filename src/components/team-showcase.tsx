@@ -99,11 +99,25 @@ export function TeamShowcase() {
               </div>
               <div className="modal-body">
                 <p className="eyebrow">
-                  <span className="eyebrow-dot" /> {String(active + 1).padStart(2, "0")} / {String(team.length).padStart(2, "0")} · OUR TEAM
+                  <span className="eyebrow-dot" /> {person.kicker ?? `${String(active + 1).padStart(2, "0")} / ${String(team.length).padStart(2, "0")} · OUR TEAM`}
                 </p>
                 <h2>{person.name}</h2>
                 {person.role && <p className="modal-desc"><strong>{person.role}</strong></p>}
                 {person.description && <p className="modal-desc">{person.description}</p>}
+                {person.additionalDescription && <p className="modal-desc">{person.additionalDescription}</p>}
+                {person.quote && <blockquote className="team-profile-quote">{person.quote}</blockquote>}
+                {person.details && (
+                  <div className={`team-profile-detail-groups${person.details.length > 1 ? " team-profile-detail-groups-multiple" : ""}`}>
+                    {person.details.map((group) => (
+                      <section className="team-profile-details" aria-label={group.title} key={group.title}>
+                        <h3>{group.title}</h3>
+                        <ul>
+                          {group.items.map((item) => <li key={item}>{item}</li>)}
+                        </ul>
+                      </section>
+                    ))}
+                  </div>
+                )}
                 <div className="modal-actions">
                   <a
                     className="button"

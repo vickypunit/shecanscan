@@ -17,7 +17,6 @@ import { faqs } from "@/data/faqs";
 import { memberships } from "@/data/memberships";
 import { Reveal } from "@/components/reveal";
 import { StepsScroller } from "@/components/steps-scroller";
-import { TeamShowcase } from "@/components/team-showcase";
 import { HeroVisual } from "@/components/hero-visual";
 import "./home-premium.css";
 import "./pdf-content.css";
@@ -83,10 +82,6 @@ const gettingStarted = {
     "Now wait, because your care starts with the right call at the right time!",
     "(A secret: you can choose the time at which we reach you!) Shhhhhhh ;)"
   ]
-};
-const authority = {
-  "kicker": "BACKED BY AUTHORITY & GRASSROOTS TRUST",
-  "title": "The SheWings Legacy & Clinical Leadership"
 };
 const spaces = {
   "title": "Your Wellness, Your Way!",
@@ -243,22 +238,6 @@ export function HomePage() {
       {/* GETTING STARTED (horizontal scroll) */}
       <section className="section steps-section">
         <StepsScroller title={gettingStarted.title} steps={gettingStarted.steps} />
-      </section>
-
-      {/* BACKED BY AUTHORITY / TEAM */}
-      <section className="section team-section">
-        <Reveal className="section-top">
-          <div>
-            <p className="eyebrow">{authority.kicker}</p>
-            <h2>{authority.title}</h2>
-          </div>
-          <Link className="text-link" href="/our-team/">
-            Meet the team <ArrowUpRight size={16} />
-          </Link>
-        </Reveal>
-        <Reveal>
-          <TeamShowcase />
-        </Reveal>
       </section>
 
       {/* SCREENING SPACES */}

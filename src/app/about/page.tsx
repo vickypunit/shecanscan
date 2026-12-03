@@ -52,14 +52,6 @@ const different = {
   ],
   "closing": "Built around women’s lives: made specially for women, so that they can acknowledge themselves as a human and not just a human."
 };
-const founder = {
-  "kicker": "OUR FOUNDER’S POV",
-  "quote": "“Women’s health has always been the most ignored area.”",
-  "paragraphs": [
-    "When we created SheCanScan, we asked one simple question: What would healthcare look like if women experienced the same ease, respect, and attentiveness they deserve in every other part of life?",
-    "So we put our hearts on the line and built a sanctuary where clinical science and calming aesthetics come together—an elite, women-first center where women are heard, cared for, looked out for, and screened seriously, not performatively. Women are finally putting their own health first, and we are here to make sure outdated, intimidating healthcare never stands in their way again."
-  ]
-};
 const mission = {
   "title": "Our Mission & Pillars",
   "missionLabel": "Our Mission:",
@@ -137,35 +129,6 @@ export default function AboutPage() {
               </ul>
               <p className="pdf-text" style={{ marginTop: 22 }}>{different.closing}</p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Founder's POV */}
-      <section className="about-founder">
-        <div className="about-founder-inner">
-          <figure className="about-founder-photo">
-            <div className="about-founder-image">
-              <Image
-                src="/doctor/madan-mohit-bhardwaj.jpeg"
-                alt="Madan Mohit Bhardwaj, Founder & Chairman of SheCanScan"
-                fill
-                sizes="(max-width: 700px) 100vw, 40vw"
-                className="about-founder-image-file"
-              />
-            </div>
-            <figcaption>
-              <strong>Madan Mohit Bhardwaj</strong>
-              <span>Founder & Chairman</span>
-            </figcaption>
-          </figure>
-
-          <div className="about-founder-content">
-            <span className="about-eyebrow">{founder.kicker}</span>
-            <p className="pdf-founder-quote">{founder.quote}</p>
-            {founder.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
           </div>
         </div>
       </section>
