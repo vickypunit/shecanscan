@@ -65,6 +65,18 @@ const mission = {
   ]
 };
 
+const founder = {
+  "kicker": "OUR FOUNDER’S POV",
+  "quote": "Women’s health has always been the most ignored area.",
+  "paragraphs": [
+    "When we created SheCanScan, we asked one simple question: What would healthcare look like if women experienced the same ease, respect, and attentiveness they deserve in every other part of life?",
+    "So we put our hearts on the line and built a sanctuary where clinical science and calming aesthetics come together—an elite, women-first center where women are heard, cared for, looked out for, and screened seriously, not performatively.",
+    "Women are finally putting their own health first, and we are here to make sure outdated, intimidating healthcare never stands in their way again."
+  ],
+  "name": "Madan Mohit Bhardwaj",
+  "role": "Founder – SheCanScan"
+};
+
 
 export default function AboutPage() {
   return (
@@ -128,6 +140,35 @@ export default function AboutPage() {
                 ))}
               </ul>
               <p className="pdf-text" style={{ marginTop: 22 }}>{different.closing}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Founder’s point of view */}
+      <section className="founder-pov" aria-labelledby="founder-pov-title">
+        <div className="founder-pov-inner">
+          <div className="founder-pov-image-wrap">
+            <Image
+              src="/doctor/madan-mohit-bhardwaj.jpeg"
+              alt="Madan Mohit Bhardwaj, Founder of SheCanScan"
+              fill
+              sizes="(max-width: 700px) 100vw, 42vw"
+              className="founder-pov-image"
+            />
+          </div>
+
+          <div className="founder-pov-content">
+            <span className="founder-pov-eyebrow">{founder.kicker}</span>
+            <h2 id="founder-pov-title" className="founder-pov-quote">
+              “{founder.quote}”
+            </h2>
+            {founder.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+            <div className="founder-pov-signature">
+              <strong>{founder.name}</strong>
+              <span>{founder.role}</span>
             </div>
           </div>
         </div>
