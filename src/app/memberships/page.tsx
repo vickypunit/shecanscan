@@ -7,7 +7,7 @@ import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import styles from "./memberships.module.css";
 
-// Content of this page (from shecanscan_draft.pdf)
+// Content of this page (from SheCanScan_final.pdf)
 const membershipsHead = {
   kicker: "CURATED CARE PACKAGES & MEMBERSHIPS",
   title: "Year-Round Protection",

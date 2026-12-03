@@ -13,14 +13,14 @@ export const faqs = [
   },
   {
     "q": "How long does a visit take?",
-    "a": "Most of our curated packages take between 60 to 90 minutes, while our Signature and customized journeys include extra unhurried time for deep consultations and complimentary spa relaxation—so you rest, recharge, and get complete clarity in one visit."
+    "a": "Most of our curated packages take between 60 and 90 minutes, while our Signature and customized journeys include extra unhurried time for deep consultations and complimentary spa relaxation—so you rest, recharge, and get complete clarity in one visit."
   },
   {
     "q": "Can I bring my mom, sister, or partner with me?",
-    "a": "Of course! Your private suite is designed to make you feel completely at home. Whether you want your mom, sister, or partner by your side for comfort—or prefer 100% solo privacy—your wish is always respected."
+    "a": "Of course! Your private suite is designed to make you feel completely at home. Whether you want your mom, sister, or partner by your side for comfort, or prefer 100% solo privacy, your wish is always respected."
   },
   {
     "q": "Does Thermalytix breast screening hurt or use radiation?",
-    "a": "Zero pain and zero radiation! Thermalytix uses non-contact thermal sensors and AI to map heat patterns without touching or compressing your breasts—making it completely safe and comfortable even for women under 30 or those with dense breast tissue."
+    "a": "Zero pain and zero radiation! Thermalytix uses non-contact thermal sensors and AI to map heat patterns without touching or compressing your breasts—making it completely safe and comfortable, even for women under 30 or those with dense breast tissue."
   }
 ];

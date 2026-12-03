@@ -6,7 +6,7 @@ import { TeamShowcase } from "@/components/team-showcase";
 import { pageMetadata } from "@/data/page-metadata";
 import "@/components/pdf-content.css";
 
-// Content of this page (from shecanscan_draft.pdf)
+// Content of this page (from SheCanScan_final.pdf)
 const authority = {
   kicker: "BACKED BY AUTHORITY & GRASSROOTS TRUST",
   title: "The SheWings Legacy & Clinical Leadership",
@@ -15,11 +15,11 @@ const authority = {
   items: [
     {
       label: "The SheWings Legacy (Est. 2019):",
-      text: "Known for launching India’s first minor-friendly sanitary pads, SheWings has impacted over 1.06 Crore women across Delhi NCR through 5,000+ grassroots health and awareness camps across 1,000+ communities.",
+      text: "Known for launching India’s first minor-friendly sanitary pads, SheWings has impacted over 1.06 crore women across Delhi NCR through 5,000+ grassroots health and awareness camps across 1,000+ communities.",
     },
     {
       label: "Global & Institutional Trust:",
-      text: "Validated by pre-launch orders worth $1 Million, partnerships with leading hospitals (Yashoda Hospitals, The Medicity), universities (Amity, Sharda, Prometheus), and proud visits from global dignitaries including Mrs. Véronique Herminie, First Lady of the Republic of Seychelles.",
+      text: "Validated by pre-launch orders worth $1 million, partnerships with leading hospitals (Yashoda Hospitals, The Medicity) and universities (Amity, Sharda, Prometheus), and proud visits from global dignitaries, including Mrs. Véronique Herminie, First Lady of the Republic of Seychelles.",
     },
   ],
 };

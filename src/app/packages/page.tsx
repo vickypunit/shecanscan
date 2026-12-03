@@ -3,7 +3,7 @@ import { ContentPage } from "@/components/content-page";
 import { pageMetadata } from "@/data/page-metadata";
 import { packages } from "@/data/packages";
 
-// Content of this page (from shecanscan_draft.pdf)
+// Content of this page (from SheCanScan_final.pdf)
 const packagesHead = {
   "kicker": "CURATED CARE PACKAGES & MEMBERSHIPS",
   "title": "Transparent, All-Inclusive Preventive Wellness",
