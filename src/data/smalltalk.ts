@@ -67,12 +67,12 @@ export const smallTalkIntents = {
     ],
     replies: {
       en: [
-        "I'm Iffi, the SheCanScan virtual assistant. I can share general information about our services, memberships, and appointments.",
-        "I'm Iffi, SheCanScan's virtual assistant. Ask me about our screening services, memberships, or booking a slot.",
+        "I'm Iffy, the SheCanScan virtual assistant. I can share general information about our services, memberships, and appointments.",
+        "I'm Iffy, SheCanScan's virtual assistant. Ask me about our screening services, memberships, or booking a slot.",
       ],
       hinglish: [
-        "Main Iffi hoon, SheCanScan ki virtual assistant. Main services, memberships aur appointments ki general jaankari de sakti hoon.",
-        "Mera naam Iffi hai. SheCanScan ki services, membership ya booking ke baare mein mujhse pooch sakte hain.",
+        "Main Iffy hoon, SheCanScan ki virtual assistant. Main services, memberships aur appointments ki general jaankari de sakti hoon.",
+        "Mera naam Iffy hai. SheCanScan ki services, membership ya booking ke baare mein mujhse pooch sakte hain.",
       ],
     },
   },
@@ -177,12 +177,12 @@ export const smallTalkIntents = {
     ],
     replies: {
       en: [
-        "Hi! I'm Iffi, the SheCanScan assistant. How can I help you today?",
+        "Hi! I'm Iffy, the SheCanScan assistant. How can I help you today?",
         "Hello! Welcome to SheCanScan. Ask me about our screening services, memberships, or booking a slot.",
-        "Hey! I'm Iffi. What would you like to know about SheCanScan?",
+        "Hey! I'm Iffy. What would you like to know about SheCanScan?",
       ],
       hinglish: [
-        "Namaste! Main Iffi hoon, SheCanScan ki assistant. Main aapki kya madad kar sakti hoon?",
+        "Namaste! Main Iffy hoon, SheCanScan ki assistant. Main aapki kya madad kar sakti hoon?",
         "Namaskar! SheCanScan ki services, membership ya booking ke baare mein poochiye.",
       ],
     },
@@ -241,3 +241,4 @@ export const medicalAdvicePatterns = [
 
 export const medicalSafetyReply =
   "I can share general website information only; I can't assess symptoms, interpret results, or provide a diagnosis. Please contact our team or a qualified healthcare professional. For urgent concerns, contact local emergency services.";
+
