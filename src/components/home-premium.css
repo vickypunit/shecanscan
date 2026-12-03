@@ -38,7 +38,7 @@
 .hx-quick-item:hover .hx-quick-arrow { transform: translate(3px, -3px); color: var(--rose); }
 
 /* ---- Intro ---- */
-.hx-intro { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: clamp(40px, 6vw, 96px); align-items: center; }
+.hx-intro { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: clamp(40px, 6vw, 96px); align-items: center; padding-block: 28px 64px; }
 .hx-intro-media { position: relative; max-width: 520px; width: 100%; margin-inline: auto; }
 .hx-intro-media::before {
   content: ""; position: absolute; inset: 8% -6% -6% 10%; border-radius: 999px 999px 40px 40px;
