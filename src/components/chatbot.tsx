@@ -63,7 +63,7 @@ function findAnswer(message: string) {
 
 const greeting: ChatMessage = {
   role: "assistant",
-  text: "Hi, I'm Sia! I can help with appointments, contact details, and general information about SheCanScan. What would you like to know?",
+  text: "Hi, I'm Iffi! I can help with appointments, contact details, and general information about SheCanScan. What would you like to know?",
 };
 
 export function Chatbot() {
@@ -156,7 +156,7 @@ export function Chatbot() {
               />
             </span>
             <div className="chatbot-heading">
-              <h2 id="chatbot-title">Sia <span>· SheCanScan Assistant</span></h2>
+              <h2 id="chatbot-title">Iffi <span>· SheCanScan Assistant</span></h2>
               <p><span className="chatbot-status" /> Here to help</p>
             </div>
             <button className="chatbot-reset" type="button" aria-label="Start a new chat" title="Start a new chat" onClick={startNewChat}>
@@ -243,7 +243,7 @@ export function Chatbot() {
         )}
       </button>
       {!open && (
-        <button className="chatbot-hint" type="button" onClick={() => setOpen(true)} aria-label="Open chat with Sia">
+        <button className="chatbot-hint" type="button" onClick={() => setOpen(true)} aria-label="Open chat with Iffi">
           <span>Hi! How may I help you?</span>
         </button>
       )}

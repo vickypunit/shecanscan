@@ -531,7 +531,7 @@
     {
       "category": "Greetings",
       "question": "How are you?",
-      "answer": "I'm doing well, thank you for asking! I'm Sia, here to help with SheCanScan. How are you doing?",
+      "answer": "I'm doing well, thank you for asking! I'm Iffi, here to help with SheCanScan. How are you doing?",
       "keywords": [
         "how are you",
         "how are you doing",
@@ -549,7 +549,7 @@
     {
       "category": "Greetings",
       "question": "What is your name?",
-      "answer": "My name is Sia. I'm SheCanScan's virtual assistant, here to help with general website questions.",
+      "answer": "My name is Iffi. I'm SheCanScan's virtual assistant, here to help with general website questions.",
       "keywords": [
         "what is your name",
         "whats your name",
@@ -582,7 +582,7 @@
     {
       "category": "Greetings",
       "question": "Nice to meet you",
-      "answer": "Nice to meet you too! I'm Sia. Ask me anything about SheCanScan, or just say hello anytime.",
+      "answer": "Nice to meet you too! I'm Iffi. Ask me anything about SheCanScan, or just say hello anytime.",
       "keywords": [
         "nice to meet you",
         "pleasure to meet you",
@@ -595,7 +595,7 @@
     {
       "category": "Greetings",
       "question": "Are you a real person?",
-      "answer": "I'm Sia, SheCanScan's virtual assistant. I can answer general website questions using a set of prepared answers.",
+      "answer": "I'm Iffi, SheCanScan's virtual assistant. I can answer general website questions using a set of prepared answers.",
       "keywords": [
         "are you real",
         "real person",

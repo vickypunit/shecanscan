@@ -67,12 +67,12 @@ export const smallTalkIntents = {
     ],
     replies: {
       en: [
-        "I'm Sia, the SheCanScan virtual assistant. I can share general information about our services, memberships, and appointments.",
-        "I'm Sia, SheCanScan's virtual assistant. Ask me about our screening services, memberships, or booking a slot.",
+        "I'm Iffi, the SheCanScan virtual assistant. I can share general information about our services, memberships, and appointments.",
+        "I'm Iffi, SheCanScan's virtual assistant. Ask me about our screening services, memberships, or booking a slot.",
       ],
       hinglish: [
-        "Main Sia hoon, SheCanScan ki virtual assistant. Main services, memberships aur appointments ki general jaankari de sakti hoon.",
-        "Mera naam Sia hai. SheCanScan ki services, membership ya booking ke baare mein mujhse pooch sakte hain.",
+        "Main Iffi hoon, SheCanScan ki virtual assistant. Main services, memberships aur appointments ki general jaankari de sakti hoon.",
+        "Mera naam Iffi hai. SheCanScan ki services, membership ya booking ke baare mein mujhse pooch sakte hain.",
       ],
     },
   },
@@ -177,12 +177,12 @@ export const smallTalkIntents = {
     ],
     replies: {
       en: [
-        "Hi! I'm Sia, the SheCanScan assistant. How can I help you today?",
+        "Hi! I'm Iffi, the SheCanScan assistant. How can I help you today?",
         "Hello! Welcome to SheCanScan. Ask me about our screening services, memberships, or booking a slot.",
-        "Hey! I'm Sia. What would you like to know about SheCanScan?",
+        "Hey! I'm Iffi. What would you like to know about SheCanScan?",
       ],
       hinglish: [
-        "Namaste! Main Sia hoon, SheCanScan ki assistant. Main aapki kya madad kar sakti hoon?",
+        "Namaste! Main Iffi hoon, SheCanScan ki assistant. Main aapki kya madad kar sakti hoon?",
         "Namaskar! SheCanScan ki services, membership ya booking ke baare mein poochiye.",
       ],
     },
