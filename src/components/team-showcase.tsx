@@ -85,24 +85,14 @@ export function TeamShowcase() {
                 <X size={20} />
               </button>
               <div className="modal-photo">
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={person.name}
-                    initial={{ opacity: 0, scale: 1.04 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    <Image
-                      className="team-profile-image"
-                      src={person.image}
-                      alt={`Photo of ${person.name}`}
-                      width={900}
-                      height={900}
-                      unoptimized
-                    />
-                  </motion.div>
-                </AnimatePresence>
+                <Image
+                  className="team-profile-image"
+                  src={person.image}
+                  alt={`Photo of ${person.name}`}
+                  fill
+                  sizes="(max-width: 560px) 100vw, 40vw"
+                  unoptimized
+                />
               </div>
               <div className="modal-body">
                 <p className="eyebrow">
