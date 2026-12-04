@@ -21,6 +21,6 @@ export const faqs = [
   },
   {
     "q": "Does Thermalytix breast screening hurt or use radiation?",
-    "a": "Zero pain and zero radiation! Thermalytix uses non-contact thermal sensors and AI to map heat patterns without touching or compressing your breasts—making it completely safe and comfortable, even for women under 30 or those with dense breast tissue."
+    "a": "Thermalytix uses non-contact thermal sensors and does not use ionizing radiation or compress the breast. It is an adjunct screening tool, not a stand-alone diagnostic test; discuss its suitability and limitations with a qualified healthcare professional."
   }
 ];

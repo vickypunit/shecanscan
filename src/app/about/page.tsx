@@ -5,7 +5,7 @@ import "@/components/pdf-content.css";
 // Content of this page (from SheCanScan_final.pdf)
 const aboutHero = {
   "title": "Because caring for women shouldn’t feel clinical, cold, or rushed.",
-  "lead": "We created an elite boutique women’s screening sanctuary that feels like coming home, pairing world-class preventive diagnostics with unhurried warmth, mindful recovery, and genuine human attention. [keyword: human ;)]"
+  "lead": "We created an elite boutique women’s screening sanctuary that feels like coming home, pairing world-class preventive diagnostics with unhurried warmth, mindful recovery, and genuine human attention."
 };
 const story = {
   "kicker": "OUR STORY",
@@ -50,7 +50,7 @@ const different = {
       "text": "Designed specifically so women feel seen, celebrated, and cared for as human beings, never rushed like a token number."
     }
   ],
-  "closing": "Built around women’s lives: made specially for women, so that they can acknowledge themselves as a human and not just a human."
+  "closing": "Made for women to feel seen, respected, and cared for as whole people—not just a number."
 };
 const mission = {
   "title": "Our Mission & Pillars",
@@ -74,7 +74,7 @@ const founder = {
     "Women are finally putting their own health first, and we are here to make sure outdated, intimidating healthcare never stands in their way again."
   ],
   "name": "Madan Mohit Bhardwaj",
-  "role": "Founder – SheCanScan"
+  "role": "Founder & Chairman"
 };
 
 

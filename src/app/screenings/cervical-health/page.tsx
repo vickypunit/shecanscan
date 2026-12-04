@@ -12,11 +12,15 @@ const spaces = {
     "items": [
       {
         "label": "Pap Smear:",
-        "text": "A quick, gentle cell check using advanced"
+        "text": "A gentle sample of cells from the cervix for laboratory examination. Your clinician can explain what to expect and when this test may be appropriate."
       },
       {
-        "label": "VIA / VILI Visual Checks & Colposcopy:",
-        "text": "Fast, non-invasive visual evaluations performed gently by our in-house female gynaecologists for immediate clarity."
+        "label": "VIA / VILI Visual Checks:",
+        "text": "Visual evaluations performed by a clinician to look for changes that may need follow-up."
+      },
+      {
+        "label": "Colposcopy:",
+        "text": "A closer examination of the cervix using magnification, which may be recommended by a clinician after screening results."
       }
     ]
   },

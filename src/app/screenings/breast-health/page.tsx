@@ -12,7 +12,7 @@ const spaces = {
     "items": [
       {
         "label": "Thermalytix AI Thermal Imaging (No-Touch, No-Radiation):",
-        "text": "High-resolution thermal sensors and smart AI map subtle temperature and blood-flow patterns across breast tissue—spotting early cellular activity long before a lump can be felt, with zero squeezing and zero radiation."
+        "text": "Non-contact thermal sensors and AI map temperature patterns across breast tissue without compression or ionizing radiation. Thermal imaging is an adjunct to clinical assessment, not a stand-alone test to diagnose or rule out breast cancer."
       },
       {
         "label": "Clinical Breast Exam (CBE):",
@@ -20,7 +20,7 @@ const spaces = {
       },
       {
         "label": "Guided Self-Exam Education:",
-        "text": "Friendly, judgment-free coaching on a simple 5-minute monthly self-check, so you stay confident between annual visits."
+        "text": "Friendly, judgment-free guidance on breast awareness and how to notice changes, so you know when to contact a qualified healthcare professional."
       }
     ]
   },

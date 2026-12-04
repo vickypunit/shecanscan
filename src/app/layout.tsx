@@ -32,10 +32,11 @@ export const metadata: Metadata = {
     template: "%s | SheCanScan",
   },
   description:
-    "Women-focused preventive healthcare by SheWings Healthcare. The center is under construction. Enquiries are welcome.",
+    "Women-focused preventive screening by SheWings Healthcare, with attentive care, clear information, and a more reassuring experience.",
   openGraph: {
     title: "SheCanScan | Preventive Healthcare Reimagined",
-    description: "Early Detection. Better Outcomes. Healthier Lives.",
+    description:
+      "Because “everything looks normal” isn’t an answer. Explore women-focused preventive screening and attentive care.",
     url: "https://shecanscan.com",
     siteName: "SheCanScan",
     type: "website",

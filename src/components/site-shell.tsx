@@ -117,7 +117,7 @@ export function Footer() {
               height={363}
             />
           </Link>
-          <p className="footer-tag">Preventive healthcare, thoughtfully reimagined.</p>
+          <p className="footer-tag">Clear information, attentive care, and preventive health designed around women.</p>
           <p className="muted">A SheWings Healthcare initiative · Center under construction · Enquiries only</p>
           <Link href="/our-team/" className="footer-team" aria-label="Meet the team">
             <span className="footer-avatars">

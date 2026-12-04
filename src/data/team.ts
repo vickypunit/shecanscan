@@ -17,45 +17,37 @@ export const team: TeamMember[] = [
   {
     name: "Madan Mohit Bhardwaj",
     image: "/doctor/madan-mohit-bhardwaj.jpeg",
-    role: "Founder – SheCanScan",
+    role: "Founder & Chairman",
     description:
-      "Mr. Madan Mohit Bhardwaj is the visionary founder of SheCanScan. He leads the initiative with a commitment to making preventive healthcare and cancer screening accessible, supportive, and empowering for every woman.",
+      "Madan Mohit Bhardwaj brings 18+ years of leadership in public policy, healthcare management, and women’s health advocacy. He serves as a Member of the Technical Advisory Group on Menstrual Hygiene Management under the Ministry of Health & Family Welfare, Government of India.",
     additionalDescription:
-      "SheCanScan is dedicated to becoming India’s first all-women cancer screening center, bringing accessible, compassionate, and high-quality preventive healthcare to women across the country.",
+      "He founded SheCanScan to help make women’s preventive healthcare more accessible, dignified, and attentive.",
     kicker: "MEET OUR FOUNDER",
     quote:
       "Every woman deserves access to early detection, timely intervention, and preventive healthcare—regardless of where she lives.",
     details: [
       {
-        title: "Founder Vision",
+        title: "Leadership",
         items: [
-          "Accessible preventive healthcare for women",
-          "Empowering communities through screening and education",
-          "Supporting early detection and compassionate care",
-        ],
-      },
-      {
-        title: "Leadership Highlights",
-        items: [
-          "Founder of SheCanScan",
-          "Focused on preventive health and early cancer detection",
-          "Committed to community-oriented healthcare initiatives",
+          "18+ years across public policy, healthcare management, and women’s health advocacy",
+          "Member of the Technical Advisory Group on Menstrual Hygiene Management, Ministry of Health & Family Welfare, Government of India",
         ],
       },
     ],
   },
   {
-    name: "Dr. Rajesh Kumar Mishra",
+    name: "Dr. Rajesh Mishra",
     image: "/doctor/dr-rajesh.webp",
-    role: "Senior Medical Consultant",
+    role: "Medical Director (MBBS, MD, DM)",
     description:
-      "Dr. Rajesh Kumar Mishra is a highly distinguished medical professional with a robust background in Critical Care Medicine and Anesthesiology. Bringing over a decade of clinical experience, he is committed to delivering exceptional patient care and implementing rigorous medical standards. As a vital contributor to the SheCanScan initiative, Dr. Mishra leverages his expertise to provide compassionate, high-quality screening and diagnostic services.",
+      "A distinguished alumnus of AIIMS New Delhi and former Director of Critical Care at Moolchand Hospital, Dr. Mishra helps ensure that SheCanScan’s clinical protocols are guided by rigorous medical standards.",
     quote:
       "Preventive care is the foundation of lasting health — early screening and personalized attention save lives.",
     details: [{
       title: "Education & Credentials",
       items: [
         "D.M. Critical Care Medicine — AIIMS, New Delhi",
+        "Former Director of Critical Care — Moolchand Hospital",
         "M.D. — NEIGRIHMS, Shillong",
         "M.B.B.S. — Patna Medical College",
         "Registration No. 93734 (Delhi Medical Council)",
