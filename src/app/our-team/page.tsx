@@ -15,11 +15,19 @@ const authority = {
   items: [
     {
       label: "The SheWings Legacy (Est. 2019):",
-      text: "Known for launching India’s first minor-friendly sanitary pads, SheWings has impacted over 1.06 crore women across Delhi NCR through 5,000+ grassroots health and awareness camps across 1,000+ communities.",
+      text: "Known for launching India’s first minor-friendly sanitary pads, SheWings has impacted over 1.06 Crore women across Delhi NCR through 5,000+ grassroots health and awareness camps across 1,000+ communities.",
+    },
+    {
+      label: "Madan Mohit Bhardwaj - Founder & Chairman:",
+      text: "Brings 18+ years of leadership in public policy, healthcare management, and women’s health advocacy; serves as a Member of the Technical Advisory Group (TAG) on Menstrual Hygiene Management under the Ministry of Health & Family Welfare, Government of India.",
+    },
+    {
+      label: "Dr. Rajesh Mishra -Medical Director (MBBS, MD, DM):",
+      text: "Distinguished alumnus of AIIMS New Delhi and former Director of Critical Care at Moolchand Hospital, ensuring every protocol meets gold-standard clinical accuracy.",
     },
     {
       label: "Global & Institutional Trust:",
-      text: "Validated by pre-launch orders worth $1 million, partnerships with leading hospitals (Yashoda Hospitals, The Medicity) and universities (Amity, Sharda, Prometheus), and proud visits from global dignitaries, including Mrs. Véronique Herminie, First Lady of the Republic of Seychelles.",
+      text: "Validated by pre-launch orders worth $1 Million, partnerships with leading hospitals (Yashoda Hospitals, The Medicity), universities (Amity, Sharda, Prometheus), and proud visits from global dignitaries including Mrs. Véronique Herminie, First Lady of the Republic of Seychelles.",
     },
   ],
 };
@@ -36,7 +44,7 @@ const page = {
 
 export const metadata: Metadata = pageMetadata(page);
 
-const icons = [Award, Globe2];
+const icons = [Award, Award, Award, Globe2];
 
 export default function Page() {
   return (

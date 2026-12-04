@@ -19,9 +19,7 @@ export const team: TeamMember[] = [
     image: "/doctor/madan-mohit-bhardwaj.jpeg",
     role: "Founder & Chairman",
     description:
-      "Madan Mohit Bhardwaj brings 18+ years of leadership in public policy, healthcare management, and women’s health advocacy. He serves as a Member of the Technical Advisory Group on Menstrual Hygiene Management under the Ministry of Health & Family Welfare, Government of India.",
-    additionalDescription:
-      "He founded SheCanScan to help make women’s preventive healthcare more accessible, dignified, and attentive.",
+      "Brings 18+ years of leadership in public policy, healthcare management, and women’s health advocacy; serves as a Member of the Technical Advisory Group (TAG) on Menstrual Hygiene Management under the Ministry of Health & Family Welfare, Government of India.",
     kicker: "MEET OUR FOUNDER",
     quote:
       "Every woman deserves access to early detection, timely intervention, and preventive healthcare—regardless of where she lives.",
@@ -40,7 +38,7 @@ export const team: TeamMember[] = [
     image: "/doctor/dr-rajesh.webp",
     role: "Medical Director (MBBS, MD, DM)",
     description:
-      "A distinguished alumnus of AIIMS New Delhi and former Director of Critical Care at Moolchand Hospital, Dr. Mishra helps ensure that SheCanScan’s clinical protocols are guided by rigorous medical standards.",
+      "Distinguished alumnus of AIIMS New Delhi and former Director of Critical Care at Moolchand Hospital, ensuring every protocol meets gold-standard clinical accuracy.",
     quote:
       "Preventive care is the foundation of lasting health — early screening and personalized attention save lives.",
     details: [{

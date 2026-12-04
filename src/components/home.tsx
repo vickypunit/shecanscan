@@ -21,86 +21,69 @@ import { HeroVisual } from "@/components/hero-visual";
 import "./home-premium.css";
 import "./pdf-content.css";
 
-// Content of this page (from SheCanScan_final.pdf)
+// Content of this page (from SheCanScan_final.pdf) - same to same
 const hero = {
-  "title": "Because “everything looks normal” isn’t an answer.",
-  "lead": "Because your body deserves more than a rushed ten-minute glance, experience deep-dive imaging, hormone clarity, and genuine, attentive care in a space made to put you at ease."
+  title: "Because “everything looks normal isn’t an answer”",
+  lead: "Because your body deserves more than a rushed ten-minutes glance, experience deep-dive imaging, hormone clarity and genuine attentive care in a space made to put you at ease.",
 };
 const intro = {
-  "paragraphs": [
-    "SheCanScan is created by SheWings Healthcare as a dedicated women-focused cancer screening center, which helps to close the gaps between how women feel and how medicine listens.",
-    "For decades, women have been conditioned to accept hurried appointments and surface-level answers—a standard of care that too often leaves subtle warning signs missed and health outcomes compromised. So we created SheCanScan, which aims to provide the best medical service and attentive care, with the formula of science, care, and a little bit of classiness, because every royalty deserves the treatment that is rightfully theirs.",
-    "Our science works around making things easy for women, so that you feel none of the complexity and trouble. You deserve to understand your own body better than anyone; that’s why we provide:"
+  paragraphs: [
+    "SheCanScan is created by SheWings Healthcare as a dedicated women-focused cancer screening center. which helps to close the gaps between how women feel and how medicine listens.",
+    "For decades, women have been conditioned to accept hurried appointments and surface-level answers-a standard of care that too often leaves subtle warning signs missed and health outcomes compromised. So we created SheCanScan which aims to provide best medical service and attentive care at best with the formula of science, care, and lil bit of classiness because- every royalty deserves the treatment that are rightfully theirs.",
+    "Our science works around making things easy for the women who feel complexity and, troubled and well, none of these, because you deserve to understand your own body better than anyone and, that’s why we provide:",
   ],
-  "list": [
+  list: [
     "Clear information",
     "Highly experienced doctors",
     "Very attentive aesthetics",
     "Informed choices",
-    "Proper luxury that hugs you just right"
+    "proper luxury which hugs you just right",
   ],
-  "aside": "(because deep down, all women are pookies at heart~)"
+  aside: "(because deep down all women are pookies at heart~)",
 };
 const whyExists = {
-  "kicker": "WHY SHECANSCAN EXISTS",
-  "title": "The Reality of Women’s Preventive Health in India",
-  "text": "Wellness is booming, yet preventive healthcare is still left behind. While modern women happily invest in spas, skincare, fitness, and self-care, they consistently delay the checkups that matter most—their breast and cervical screenings. The gap isn’t a lack of care; it’s the intimidating, clinical hospital experience.",
-  "stats": [
-    {
-      "value": "71.5 Cr+",
-      "label": "Women in India Today",
-      "text": "Massive underserved population needing accessible preventive care"
-    },
-    {
-      "value": "63 Lakh+",
-      "label": "Breast Cancer Burden",
-      "text": "Prevalence estimate across India, often caught too late"
-    },
-    {
-      "value": "1.3 Cr+",
-      "label": "Cervical Health Burden",
-      "text": "Women affected by cervical cancer and related conditions"
-    }
+  kicker: "WHY SHECANSCAN EXISTS",
+  title: "The Reality of Women’s Preventive Health in India",
+  text: "Wellness is booming, yet preventive healthcare is still left behind. While modern women happily invest in spas, skincare, fitness, and self-care, they consistently delay the checkups that matter most, their breast and cervical screenings. The gap isn’t a lack of care; it’s the intimidating, clinical hospital experience.",
+  stats: [
+    { value: "71.5 Cr+", label: "Women in India Today", text: "Massive underserved population needing accessible preventive care" },
+    { value: "63 Lakh+", label: "Breast Cancer Burden", text: "Prevalence estimate across India, often caught too late" },
+    { value: "1.3 Cr+", label: "Cervical Health Burden", text: "Women affected by cervical cancer & related conditions" },
   ],
-  "points": [
-    {
-      "label": "Why Women Delay Checkups:",
-      "text": "Fragmented diagnostic centers, fear of pain or radiation, lack of privacy, and rushed doctors who dismiss early symptoms."
-    },
-    {
-      "label": "The SheCanScan Shift:",
-      "text": "The challenge isn’t treatment; it is early detection before cancer becomes life-threatening. By turning screening into a pampering, private, women-led experience, we turn fear into a ritual women actually look forward to."
-    }
-  ]
+  points: [
+    { label: "Why Women Delay Checkups:", text: "Fragmented diagnostic centers, fear of pain or radiation, lack of privacy, and rushed doctors who dismiss early symptoms." },
+    { label: "The SheCanScan Shift:", text: "The challenge isn’t treatment, it is early detection before cancer becomes life-threatening. By turning screening into a pampering, private, women-led experience, we turn fear into a ritual women actually look forward to." },
+  ],
 };
 const gettingStarted = {
-  "title": "Getting started is simple.",
-  "steps": [
-    "Open the website.",
-    "Choose your desired elite aesthetic package.",
-    "Provide information and enquire.",
-    "Now wait, because your care starts with the right call at the right time!",
-    "(A secret: you can choose the time at which we reach you!) Shhhhhhh ;)"
-  ]
+  title: "Getting started is simple.",
+  steps: [
+    "Open the website",
+    "Choose your desired elite aesthetic package",
+    "Provide information and enquire",
+    "Now wait-because your care starts with the right call at the right time!",
+    "(a secret: you can choose at what time we reach you!) shhhhhhh ;)",
+  ],
 };
 const spaces = {
-  "title": "Your Wellness, Your Way!",
-  "sub": "Interactive Guide to Our Screening Spaces",
-  "text": "Taking charge of your health shouldn’t feel overwhelming. Explore our specialized care spaces below, each designed to be gentle, radiation-free, and 100% attention-led."
+  title: "Your Wellness, Your Way!",
+  sub: "Interactive Guide to Our Screening Spaces",
+  text: "Taking charge of your health shouldn’t feel overwhelming. Explore our specialized care spaces below, each designed to be gentle, radiation-free, and 100% attention-led.",
 };
 const packagesHead = {
-  "kicker": "CURATED CARE PACKAGES & MEMBERSHIPS",
-  "title": "Transparent, All-Inclusive Preventive Wellness",
-  "includedLabel": "What’s Included"
+  kicker: "CURATED CARE PACKAGES & MEMBERSHIPS",
+  title: "Transparent, All-Inclusive Preventive Wellness",
+  includedLabel: "What’s Included",
 };
 const membershipsHead = {
-  "title": "Year-Round Protection",
-  "text": "Annual Wellness Memberships are also available for year-round priority care:"
+  title: "Year-Round Protection",
+  text: "Annual Wellness Memberships are also available for year-round priority care:",
 };
 const finalCta = {
-  "title": "Ready to Put Yourself First?",
-  "text": "Together, we can create a future where early detection is effortless and prevention is the norm."
+  title: "Ready to Put Yourself First?",
+  text: "Together, we can create a future where early detection is effortless and prevention is the norm.",
 };
+const faqHeading = "Frequently asked questions";
 
 
 export function ButtonLink({
@@ -346,7 +329,7 @@ export function HomePage() {
       {/* FAQ */}
       <section className="section faq-section">
         <Reveal>
-          <h2>Frequently Asked Questions</h2>
+          <h2>{faqHeading}</h2>
         </Reveal>
         <div className="faq-list">
           {faqs.map((f, i) => (
