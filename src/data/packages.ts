@@ -9,7 +9,7 @@ export const packages = [
     name: "Advanced Package",
     tier: "(Go Deeper, Stay Ahead)",
     price: "₹10,999",
-    note: "Everything in Essential PLUS Pap Smear, Colposcopy, CA-125 Ovarian Marker, and Mammography (as clinically advised).",
+    note: "Everything in Essential PLUS, Pap Smear, Colposcopy, CA-125 Ovarian Marker, and Mammography (as clinically advised).",
   },
   {
     name: "Signature Package",

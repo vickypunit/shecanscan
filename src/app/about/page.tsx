@@ -4,17 +4,17 @@ import "@/components/pdf-content.css";
 
 // Content of this page (from SheCanScan_final.pdf) - same to same
 const aboutHero = {
-  title: "Because caring for women shouldn’t feel clinical, cold or rushed.",
-  lead: "We created an elite boutique women’s screening sanctuary that feels like coming home, pairing world class preventive diagnostics with unhurried warmth, mindful recovery and genuine human attention.",
+  title: "Because caring for women shouldn’t feel clinical,cold or rushed.",
+  lead: "We created an elite boutique women’s screening sanctuary that feels like coming home pairing world class preventive diagnostics with unhurried warmth,mindful recovery and genuine human attention.",
   tag: "#keyword:human ;)",
 };
 const story = {
   kicker: "OUR STORY",
   paragraphs: [
-    "For most women, getting a health checkup means bracing for an exhausting day: sterile waiting rooms, harsh fluorescent lights, hurried five minute appointments, and a nagging feeling that no one is truly listening. Even when something feels off in your body it is far too common to walk out with a vague “everything looks normal” and zero real clarity!",
+    "For most women,getting a health checkup means bracing for an exhausting day:sterile waiting rooms,harsh fluorescent lights,hurried five minute appointments ,and a nagging feeling that no one is truly listening . Even when something feels off in your body it is far too common to walk out with a vague ‘’everything looks normal’’ and zero real clarity!",
   ],
-  statement: "We built SheCanScan because women deserve a completely different standard of care.",
-  after: "Every single detail of our centre was designed with patience, empathy, and intention. Instead of a crowded hospital, you step into a serene, soft lit boutique sanctuary built exclusively for women. Here, you aren’t rushed from room to room- you are welcomed, heard, and guided through a deeply personal diagnostic experience at a pace that respects both your body and your time.",
+  statement: "We built shecanscan because women deserve a completely different standard of care.",
+  after: "Every single detail of our centre was designed with patience,empathy,and intention.Instead of a crowded hospital,you step into a serene ,soft lit boutique sanctuary built exclusively for women.Here, you aren't rushed from room to room- you are welcomed ,heard,and guided through a deeply personal diagnostic experience at a pace that respects both your body and your time.",
   wholeWoman: "Whole-Woman Care Designed Around Your Life",
 };
 const howWeCare = {
@@ -33,7 +33,7 @@ const different = {
     { label: "Unhurried Consultations:", text: "Our specialists take every question seriously and explain your results in clear, everyday language-zero confusing medical jargon." },
   ],
   built: [
-    { label: "Built Around Women’s Lives:", text: "Designed specifically so women feel seen, celebrated, and cared for as human beings, never rushed like a token number." },
+    { label: "Built Around Women’s Lives:", text: "Designed specifically so women feel seen, celebrated, and cared for as human beings,never rushed like a token number" },
     { label: "Built around women’s life:", text: "Made specially for women for them to acknowledge themselves as a human and not just a human." },
   ],
 };
@@ -46,7 +46,7 @@ const mission = {
     "Women’s Health Awareness",
     "Preventive Screening Awareness",
     "Breast & Cervical Health Education",
-    "Informed Healthcare Decisions",
+    "Informed Healthcare Decisions.",
   ],
 };
 

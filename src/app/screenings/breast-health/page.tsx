@@ -6,9 +6,9 @@ import { pageMetadata } from "@/data/page-metadata";
 const spaces = {
   title: "Your Wellness, Your Way!",
   breast: {
-    title: "Space 01: Smart, Gentle Care for Your Girls",
+    title: "Smart, Gentle Care for Your Girls",
     first: "Breasts are dynamic, ever-changing, and totally unique to you.",
-    text: "Breasts are dynamic, ever-changing, and totally unique to you. Understanding what’s happening on the inside makes it way easier to spot what’s normal, and when to check in with a doctor. Breast checkups shouldn’t feel cold, painful, or intimidating. At SheCanScan, we pair radiation-free AI thermal imaging with expert, women-led clinical care so checking in on your breast health feels easy, safe, and empowering!",
+    text: "Breasts are dynamic, ever-changing, and totally unique to you. Understanding what’s happening on the inside makes it way easier to spot what’s normal ,and when to check in with a doctor. Breast checkups shouldn’t feel cold, painful, or intimidating. At SheCanScan, we pair radiation-free AI thermal imaging with expert, women-led clinical care so checking in on your breast health feels easy, safe, and empowering!",
     items: [
       { label: "Thermalytix AI Thermal Imaging (No-Touch, No-Radiation):", text: "High-resolution thermal sensors and smart AI map subtle temperature and blood-flow patterns across breast tissue—spotting early cellular activity long before a lump can be felt, with zero squeezing and zero radiation." },
       { label: "Clinical Breast Exam (CBE):", text: "A thorough, unhurried physical check performed gently by our trained female clinicians to assess texture, symmetry, and skin health." },
@@ -16,7 +16,7 @@ const spaces = {
     ],
   },
   cervical: {
-    title: "Space 02: Know Your Cervix, Love Your Body",
+    title: "Know Your Cervix, Love Your Body",
     first: "Your cervix works quietly behind the scenes every single day.",
   },
 };

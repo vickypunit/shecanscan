@@ -1,6 +1,6 @@
 export const services = [
-  { title: "Space 01: Smart, Gentle Care for Your Girls", href: "/screenings/breast-health/", text: "Breasts are dynamic, ever-changing, and totally unique to you." },
-  { title: "Space 02: Know Your Cervix, Love Your Body", href: "/screenings/cervical-health/", text: "Your cervix works quietly behind the scenes every single day." },
+  { title: "Smart, Gentle Care for Your Girls", href: "/screenings/breast-health/", text: "Breasts are dynamic, ever-changing, and totally unique to you." },
+  { title: "Know Your Cervix, Love Your Body", href: "/screenings/cervical-health/", text: "Your cervix works quietly behind the scenes every single day." },
 ];
 
 export const serviceImages = [

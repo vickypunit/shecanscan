@@ -23,14 +23,14 @@ import "./pdf-content.css";
 
 // Content of this page (from SheCanScan_final.pdf) - same to same
 const hero = {
-  title: "Because “everything looks normal isn’t an answer”",
-  lead: "Because your body deserves more than a rushed ten-minutes glance, experience deep-dive imaging, hormone clarity and genuine attentive care in a space made to put you at ease.",
+  title: "Because ‘’everything looks normal isn't an answer’’",
+  lead: "Because your body deserves more than a rushed ten-minutes glance, experience deep-dive imaging ,hormone clarity and genuine attentive care in a space made to put you at ease.",
 };
 const intro = {
   paragraphs: [
-    "SheCanScan is created by SheWings Healthcare as a dedicated women-focused cancer screening center. which helps to close the gaps between how women feel and how medicine listens.",
-    "For decades, women have been conditioned to accept hurried appointments and surface-level answers-a standard of care that too often leaves subtle warning signs missed and health outcomes compromised. So we created SheCanScan which aims to provide best medical service and attentive care at best with the formula of science, care, and lil bit of classiness because- every royalty deserves the treatment that are rightfully theirs.",
-    "Our science works around making things easy for the women who feel complexity and, troubled and well, none of these, because you deserve to understand your own body better than anyone and, that’s why we provide:",
+    "SheCanScan is created by SheWings Healthcare as a dedicated women-focused cancer screening center.which helps to close the gaps between how women feel and how medicine listens .",
+    "For decades ,women have been conditioned to accept hurried appointments and surface-level answers-a standard of care that too often leaves subtle warning signs missed and health outcomes compromised. So we created shecanscan which aims to provide best medical service and attentive care at best with the formula of science , care, and lil bit of classiness because- every royalty deserves the treatment that are rightfully theirs.",
+    "Our science works around making things easy for the women who feel complexity and, troubled and well, none of these, because you deserve to understand your own body better than anyone and ,that’s why we provide:",
   ],
   list: [
     "Clear information",
@@ -44,7 +44,7 @@ const intro = {
 const whyExists = {
   kicker: "WHY SHECANSCAN EXISTS",
   title: "The Reality of Women’s Preventive Health in India",
-  text: "Wellness is booming, yet preventive healthcare is still left behind. While modern women happily invest in spas, skincare, fitness, and self-care, they consistently delay the checkups that matter most, their breast and cervical screenings. The gap isn’t a lack of care; it’s the intimidating, clinical hospital experience.",
+  text: "Wellness is booming, yet preventive healthcare is still left behind. While modern women happily invest in spas, skincare, fitness, and self-care, they consistently delay the checkups that matter most,their breast and cervical screenings. The gap isn't a lack of care; it's the intimidating, clinical hospital experience.",
   stats: [
     { value: "71.5 Cr+", label: "Women in India Today", text: "Massive underserved population needing accessible preventive care" },
     { value: "63 Lakh+", label: "Breast Cancer Burden", text: "Prevalence estimate across India, often caught too late" },
@@ -52,15 +52,15 @@ const whyExists = {
   ],
   points: [
     { label: "Why Women Delay Checkups:", text: "Fragmented diagnostic centers, fear of pain or radiation, lack of privacy, and rushed doctors who dismiss early symptoms." },
-    { label: "The SheCanScan Shift:", text: "The challenge isn’t treatment, it is early detection before cancer becomes life-threatening. By turning screening into a pampering, private, women-led experience, we turn fear into a ritual women actually look forward to." },
+    { label: "The SheCanScan Shift:", text: "The challenge isn't treatment,it is early detection before cancer becomes life-threatening. By turning screening into a pampering, private, women-led experience, we turn fear into a ritual women actually look forward to." },
   ],
 };
 const gettingStarted = {
   title: "Getting started is simple.",
   steps: [
-    "Open the website",
-    "Choose your desired elite aesthetic package",
-    "Provide information and enquire",
+    "open the website",
+    "choose your desired elite aesthetic package",
+    "provide information and enquire",
     "Now wait-because your care starts with the right call at the right time!",
     "(a secret: you can choose at what time we reach you!) shhhhhhh ;)",
   ],
@@ -68,7 +68,7 @@ const gettingStarted = {
 const spaces = {
   title: "Your Wellness, Your Way!",
   sub: "Interactive Guide to Our Screening Spaces",
-  text: "Taking charge of your health shouldn’t feel overwhelming. Explore our specialized care spaces below, each designed to be gentle, radiation-free, and 100% attention-led.",
+  text: "Taking charge of your health shouldn't feel overwhelming. Explore our specialized care spaces below, each designed to be gentle, radiation-free, and 100% attention-led.",
 };
 const packagesHead = {
   kicker: "CURATED CARE PACKAGES & MEMBERSHIPS",
